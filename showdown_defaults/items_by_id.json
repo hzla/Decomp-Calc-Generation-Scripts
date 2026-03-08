@@ -1,0 +1,3361 @@
+{
+    "berryjuice": {
+        "kind": "Item",
+        "id": "berryjuice",
+        "name": "Berry Juice"
+    },
+    "blackbelt": {
+        "kind": "Item",
+        "id": "blackbelt",
+        "name": "Black Belt"
+    },
+    "blackglasses": {
+        "kind": "Item",
+        "id": "blackglasses",
+        "name": "Black Glasses"
+    },
+    "brightpowder": {
+        "kind": "Item",
+        "id": "brightpowder",
+        "name": "Bright Powder"
+    },
+    "charcoal": {
+        "kind": "Item",
+        "id": "charcoal",
+        "name": "Charcoal"
+    },
+    "dragonfang": {
+        "kind": "Item",
+        "id": "dragonfang",
+        "name": "Dragon Fang"
+    },
+    "dragonscale": {
+        "kind": "Item",
+        "id": "dragonscale",
+        "name": "Dragon Scale"
+    },
+    "everstone": {
+        "kind": "Item",
+        "id": "everstone",
+        "name": "Everstone"
+    },
+    "fastball": {
+        "kind": "Item",
+        "id": "fastball",
+        "name": "Fast Ball"
+    },
+    "firestone": {
+        "kind": "Item",
+        "id": "firestone",
+        "name": "Fire Stone"
+    },
+    "focusband": {
+        "kind": "Item",
+        "id": "focusband",
+        "name": "Focus Band"
+    },
+    "friendball": {
+        "kind": "Item",
+        "id": "friendball",
+        "name": "Friend Ball"
+    },
+    "greatball": {
+        "kind": "Item",
+        "id": "greatball",
+        "name": "Great Ball"
+    },
+    "hardstone": {
+        "kind": "Item",
+        "id": "hardstone",
+        "name": "Hard Stone"
+    },
+    "heavyball": {
+        "kind": "Item",
+        "id": "heavyball",
+        "name": "Heavy Ball"
+    },
+    "kingsrock": {
+        "kind": "Item",
+        "id": "kingsrock",
+        "name": "King's Rock"
+    },
+    "leafstone": {
+        "kind": "Item",
+        "id": "leafstone",
+        "name": "Leaf Stone"
+    },
+    "leftovers": {
+        "kind": "Item",
+        "id": "leftovers",
+        "name": "Leftovers"
+    },
+    "levelball": {
+        "kind": "Item",
+        "id": "levelball",
+        "name": "Level Ball"
+    },
+    "lightball": {
+        "kind": "Item",
+        "id": "lightball",
+        "name": "Light Ball"
+    },
+    "loveball": {
+        "kind": "Item",
+        "id": "loveball",
+        "name": "Love Ball"
+    },
+    "luckypunch": {
+        "kind": "Item",
+        "id": "luckypunch",
+        "name": "Lucky Punch"
+    },
+    "lureball": {
+        "kind": "Item",
+        "id": "lureball",
+        "name": "Lure Ball"
+    },
+    "magnet": {
+        "kind": "Item",
+        "id": "magnet",
+        "name": "Magnet"
+    },
+    "mail": {
+        "kind": "Item",
+        "id": "mail",
+        "name": "Mail"
+    },
+    "masterball": {
+        "kind": "Item",
+        "id": "masterball",
+        "name": "Master Ball"
+    },
+    "metalcoat": {
+        "kind": "Item",
+        "id": "metalcoat",
+        "name": "Metal Coat"
+    },
+    "metalpowder": {
+        "kind": "Item",
+        "id": "metalpowder",
+        "name": "Metal Powder"
+    },
+    "miracleseed": {
+        "kind": "Item",
+        "id": "miracleseed",
+        "name": "Miracle Seed"
+    },
+    "moonball": {
+        "kind": "Item",
+        "id": "moonball",
+        "name": "Moon Ball"
+    },
+    "moonstone": {
+        "kind": "Item",
+        "id": "moonstone",
+        "name": "Moon Stone"
+    },
+    "mysticwater": {
+        "kind": "Item",
+        "id": "mysticwater",
+        "name": "Mystic Water"
+    },
+    "nevermeltice": {
+        "kind": "Item",
+        "id": "nevermeltice",
+        "name": "Never-Melt Ice"
+    },
+    "poisonbarb": {
+        "kind": "Item",
+        "id": "poisonbarb",
+        "name": "Poison Barb"
+    },
+    "pokeball": {
+        "kind": "Item",
+        "id": "pokeball",
+        "name": "Poke Ball"
+    },
+    "quickclaw": {
+        "kind": "Item",
+        "id": "quickclaw",
+        "name": "Quick Claw"
+    },
+    "safariball": {
+        "kind": "Item",
+        "id": "safariball",
+        "name": "Safari Ball"
+    },
+    "scopelens": {
+        "kind": "Item",
+        "id": "scopelens",
+        "name": "Scope Lens"
+    },
+    "sharpbeak": {
+        "kind": "Item",
+        "id": "sharpbeak",
+        "name": "Sharp Beak"
+    },
+    "silverpowder": {
+        "kind": "Item",
+        "id": "silverpowder",
+        "name": "Silver Powder"
+    },
+    "softsand": {
+        "kind": "Item",
+        "id": "softsand",
+        "name": "Soft Sand"
+    },
+    "spelltag": {
+        "kind": "Item",
+        "id": "spelltag",
+        "name": "Spell Tag"
+    },
+    "sportball": {
+        "kind": "Item",
+        "id": "sportball",
+        "name": "Sport Ball"
+    },
+    "stick": {
+        "kind": "Item",
+        "id": "stick",
+        "name": "Stick"
+    },
+    "sunstone": {
+        "kind": "Item",
+        "id": "sunstone",
+        "name": "Sun Stone"
+    },
+    "thickclub": {
+        "kind": "Item",
+        "id": "thickclub",
+        "name": "Thick Club"
+    },
+    "thunderstone": {
+        "kind": "Item",
+        "id": "thunderstone",
+        "name": "Thunder Stone"
+    },
+    "twistedspoon": {
+        "kind": "Item",
+        "id": "twistedspoon",
+        "name": "Twisted Spoon"
+    },
+    "ultraball": {
+        "kind": "Item",
+        "id": "ultraball",
+        "name": "Ultra Ball"
+    },
+    "upgrade": {
+        "kind": "Item",
+        "id": "upgrade",
+        "name": "Up-Grade"
+    },
+    "waterstone": {
+        "kind": "Item",
+        "id": "waterstone",
+        "name": "Water Stone"
+    },
+    "aguavberry": {
+        "kind": "Item",
+        "id": "aguavberry",
+        "name": "Aguav Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Dragon"
+        }
+    },
+    "apicotberry": {
+        "kind": "Item",
+        "id": "apicotberry",
+        "name": "Apicot Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Ground"
+        }
+    },
+    "aspearberry": {
+        "kind": "Item",
+        "id": "aspearberry",
+        "name": "Aspear Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Ice"
+        }
+    },
+    "belueberry": {
+        "kind": "Item",
+        "id": "belueberry",
+        "name": "Belue Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Electric"
+        }
+    },
+    "blukberry": {
+        "kind": "Item",
+        "id": "blukberry",
+        "name": "Bluk Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Fire"
+        }
+    },
+    "cheriberry": {
+        "kind": "Item",
+        "id": "cheriberry",
+        "name": "Cheri Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Fire"
+        }
+    },
+    "chestoberry": {
+        "kind": "Item",
+        "id": "chestoberry",
+        "name": "Chesto Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Water"
+        }
+    },
+    "choiceband": {
+        "kind": "Item",
+        "id": "choiceband",
+        "name": "Choice Band"
+    },
+    "clawfossil": {
+        "kind": "Item",
+        "id": "clawfossil",
+        "name": "Claw Fossil"
+    },
+    "cornnberry": {
+        "kind": "Item",
+        "id": "cornnberry",
+        "name": "Cornn Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Bug"
+        }
+    },
+    "deepseascale": {
+        "kind": "Item",
+        "id": "deepseascale",
+        "name": "Deep Sea Scale"
+    },
+    "deepseatooth": {
+        "kind": "Item",
+        "id": "deepseatooth",
+        "name": "Deep Sea Tooth"
+    },
+    "diveball": {
+        "kind": "Item",
+        "id": "diveball",
+        "name": "Dive Ball"
+    },
+    "domefossil": {
+        "kind": "Item",
+        "id": "domefossil",
+        "name": "Dome Fossil"
+    },
+    "durinberry": {
+        "kind": "Item",
+        "id": "durinberry",
+        "name": "Durin Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Water"
+        }
+    },
+    "enigmaberry": {
+        "kind": "Item",
+        "id": "enigmaberry",
+        "name": "Enigma Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Bug"
+        }
+    },
+    "figyberry": {
+        "kind": "Item",
+        "id": "figyberry",
+        "name": "Figy Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Bug"
+        }
+    },
+    "ganlonberry": {
+        "kind": "Item",
+        "id": "ganlonberry",
+        "name": "Ganlon Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Ice"
+        }
+    },
+    "grepaberry": {
+        "kind": "Item",
+        "id": "grepaberry",
+        "name": "Grepa Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Flying"
+        }
+    },
+    "helixfossil": {
+        "kind": "Item",
+        "id": "helixfossil",
+        "name": "Helix Fossil"
+    },
+    "hondewberry": {
+        "kind": "Item",
+        "id": "hondewberry",
+        "name": "Hondew Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Ground"
+        }
+    },
+    "iapapaberry": {
+        "kind": "Item",
+        "id": "iapapaberry",
+        "name": "Iapapa Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Dark"
+        }
+    },
+    "kelpsyberry": {
+        "kind": "Item",
+        "id": "kelpsyberry",
+        "name": "Kelpsy Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Fighting"
+        }
+    },
+    "lansatberry": {
+        "kind": "Item",
+        "id": "lansatberry",
+        "name": "Lansat Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Flying"
+        }
+    },
+    "laxincense": {
+        "kind": "Item",
+        "id": "laxincense",
+        "name": "Lax Incense"
+    },
+    "leppaberry": {
+        "kind": "Item",
+        "id": "leppaberry",
+        "name": "Leppa Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Fighting"
+        }
+    },
+    "liechiberry": {
+        "kind": "Item",
+        "id": "liechiberry",
+        "name": "Liechi Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Grass"
+        }
+    },
+    "lumberry": {
+        "kind": "Item",
+        "id": "lumberry",
+        "name": "Lum Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Flying"
+        }
+    },
+    "luxuryball": {
+        "kind": "Item",
+        "id": "luxuryball",
+        "name": "Luxury Ball"
+    },
+    "machobrace": {
+        "kind": "Item",
+        "id": "machobrace",
+        "name": "Macho Brace"
+    },
+    "magoberry": {
+        "kind": "Item",
+        "id": "magoberry",
+        "name": "Mago Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Ghost"
+        }
+    },
+    "magostberry": {
+        "kind": "Item",
+        "id": "magostberry",
+        "name": "Magost Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Rock"
+        }
+    },
+    "mentalherb": {
+        "kind": "Item",
+        "id": "mentalherb",
+        "name": "Mental Herb"
+    },
+    "nanabberry": {
+        "kind": "Item",
+        "id": "nanabberry",
+        "name": "Nanab Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Water"
+        }
+    },
+    "nestball": {
+        "kind": "Item",
+        "id": "nestball",
+        "name": "Nest Ball"
+    },
+    "netball": {
+        "kind": "Item",
+        "id": "netball",
+        "name": "Net Ball"
+    },
+    "nomelberry": {
+        "kind": "Item",
+        "id": "nomelberry",
+        "name": "Nomel Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Dragon"
+        }
+    },
+    "oranberry": {
+        "kind": "Item",
+        "id": "oranberry",
+        "name": "Oran Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Poison"
+        }
+    },
+    "pamtreberry": {
+        "kind": "Item",
+        "id": "pamtreberry",
+        "name": "Pamtre Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Steel"
+        }
+    },
+    "pechaberry": {
+        "kind": "Item",
+        "id": "pechaberry",
+        "name": "Pecha Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Electric"
+        }
+    },
+    "persimberry": {
+        "kind": "Item",
+        "id": "persimberry",
+        "name": "Persim Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Ground"
+        }
+    },
+    "petayaberry": {
+        "kind": "Item",
+        "id": "petayaberry",
+        "name": "Petaya Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Poison"
+        }
+    },
+    "pinapberry": {
+        "kind": "Item",
+        "id": "pinapberry",
+        "name": "Pinap Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Grass"
+        }
+    },
+    "pomegberry": {
+        "kind": "Item",
+        "id": "pomegberry",
+        "name": "Pomeg Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Ice"
+        }
+    },
+    "premierball": {
+        "kind": "Item",
+        "id": "premierball",
+        "name": "Premier Ball"
+    },
+    "qualotberry": {
+        "kind": "Item",
+        "id": "qualotberry",
+        "name": "Qualot Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Poison"
+        }
+    },
+    "rabutaberry": {
+        "kind": "Item",
+        "id": "rabutaberry",
+        "name": "Rabuta Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Ghost"
+        }
+    },
+    "rawstberry": {
+        "kind": "Item",
+        "id": "rawstberry",
+        "name": "Rawst Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Grass"
+        }
+    },
+    "razzberry": {
+        "kind": "Item",
+        "id": "razzberry",
+        "name": "Razz Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Steel"
+        }
+    },
+    "repeatball": {
+        "kind": "Item",
+        "id": "repeatball",
+        "name": "Repeat Ball"
+    },
+    "rootfossil": {
+        "kind": "Item",
+        "id": "rootfossil",
+        "name": "Root Fossil"
+    },
+    "salacberry": {
+        "kind": "Item",
+        "id": "salacberry",
+        "name": "Salac Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Fighting"
+        }
+    },
+    "seaincense": {
+        "kind": "Item",
+        "id": "seaincense",
+        "name": "Sea Incense"
+    },
+    "shellbell": {
+        "kind": "Item",
+        "id": "shellbell",
+        "name": "Shell Bell"
+    },
+    "silkscarf": {
+        "kind": "Item",
+        "id": "silkscarf",
+        "name": "Silk Scarf"
+    },
+    "sitrusberry": {
+        "kind": "Item",
+        "id": "sitrusberry",
+        "name": "Sitrus Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Psychic"
+        }
+    },
+    "soothebell": {
+        "kind": "Item",
+        "id": "soothebell",
+        "name": "Soothe Bell"
+    },
+    "souldew": {
+        "kind": "Item",
+        "id": "souldew",
+        "name": "Soul Dew"
+    },
+    "spelonberry": {
+        "kind": "Item",
+        "id": "spelonberry",
+        "name": "Spelon Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Dark"
+        }
+    },
+    "starfberry": {
+        "kind": "Item",
+        "id": "starfberry",
+        "name": "Starf Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Psychic"
+        }
+    },
+    "tamatoberry": {
+        "kind": "Item",
+        "id": "tamatoberry",
+        "name": "Tamato Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Psychic"
+        }
+    },
+    "timerball": {
+        "kind": "Item",
+        "id": "timerball",
+        "name": "Timer Ball"
+    },
+    "watmelberry": {
+        "kind": "Item",
+        "id": "watmelberry",
+        "name": "Watmel Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Fire"
+        }
+    },
+    "wepearberry": {
+        "kind": "Item",
+        "id": "wepearberry",
+        "name": "Wepear Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 90,
+            "type": "Electric"
+        }
+    },
+    "whiteherb": {
+        "kind": "Item",
+        "id": "whiteherb",
+        "name": "White Herb"
+    },
+    "wikiberry": {
+        "kind": "Item",
+        "id": "wikiberry",
+        "name": "Wiki Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Rock"
+        }
+    },
+    "adamantorb": {
+        "kind": "Item",
+        "id": "adamantorb",
+        "name": "Adamant Orb"
+    },
+    "armorfossil": {
+        "kind": "Item",
+        "id": "armorfossil",
+        "name": "Armor Fossil"
+    },
+    "babiriberry": {
+        "kind": "Item",
+        "id": "babiriberry",
+        "name": "Babiri Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Steel"
+        }
+    },
+    "bigroot": {
+        "kind": "Item",
+        "id": "bigroot",
+        "name": "Big Root"
+    },
+    "blacksludge": {
+        "kind": "Item",
+        "id": "blacksludge",
+        "name": "Black Sludge"
+    },
+    "chartiberry": {
+        "kind": "Item",
+        "id": "chartiberry",
+        "name": "Charti Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Rock"
+        }
+    },
+    "cherishball": {
+        "kind": "Item",
+        "id": "cherishball",
+        "name": "Cherish Ball"
+    },
+    "chilanberry": {
+        "kind": "Item",
+        "id": "chilanberry",
+        "name": "Chilan Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Normal"
+        }
+    },
+    "choicescarf": {
+        "kind": "Item",
+        "id": "choicescarf",
+        "name": "Choice Scarf"
+    },
+    "choicespecs": {
+        "kind": "Item",
+        "id": "choicespecs",
+        "name": "Choice Specs"
+    },
+    "chopleberry": {
+        "kind": "Item",
+        "id": "chopleberry",
+        "name": "Chople Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Fighting"
+        }
+    },
+    "cobaberry": {
+        "kind": "Item",
+        "id": "cobaberry",
+        "name": "Coba Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Flying"
+        }
+    },
+    "colburberry": {
+        "kind": "Item",
+        "id": "colburberry",
+        "name": "Colbur Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Dark"
+        }
+    },
+    "custapberry": {
+        "kind": "Item",
+        "id": "custapberry",
+        "name": "Custap Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Ghost"
+        }
+    },
+    "damprock": {
+        "kind": "Item",
+        "id": "damprock",
+        "name": "Damp Rock"
+    },
+    "dawnstone": {
+        "kind": "Item",
+        "id": "dawnstone",
+        "name": "Dawn Stone"
+    },
+    "destinyknot": {
+        "kind": "Item",
+        "id": "destinyknot",
+        "name": "Destiny Knot"
+    },
+    "dracoplate": {
+        "kind": "Item",
+        "id": "dracoplate",
+        "name": "Draco Plate"
+    },
+    "dreadplate": {
+        "kind": "Item",
+        "id": "dreadplate",
+        "name": "Dread Plate"
+    },
+    "dubiousdisc": {
+        "kind": "Item",
+        "id": "dubiousdisc",
+        "name": "Dubious Disc"
+    },
+    "duskball": {
+        "kind": "Item",
+        "id": "duskball",
+        "name": "Dusk Ball"
+    },
+    "duskstone": {
+        "kind": "Item",
+        "id": "duskstone",
+        "name": "Dusk Stone"
+    },
+    "earthplate": {
+        "kind": "Item",
+        "id": "earthplate",
+        "name": "Earth Plate"
+    },
+    "electirizer": {
+        "kind": "Item",
+        "id": "electirizer",
+        "name": "Electirizer"
+    },
+    "expertbelt": {
+        "kind": "Item",
+        "id": "expertbelt",
+        "name": "Expert Belt"
+    },
+    "fistplate": {
+        "kind": "Item",
+        "id": "fistplate",
+        "name": "Fist Plate"
+    },
+    "flameorb": {
+        "kind": "Item",
+        "id": "flameorb",
+        "name": "Flame Orb"
+    },
+    "flameplate": {
+        "kind": "Item",
+        "id": "flameplate",
+        "name": "Flame Plate"
+    },
+    "focussash": {
+        "kind": "Item",
+        "id": "focussash",
+        "name": "Focus Sash"
+    },
+    "fullincense": {
+        "kind": "Item",
+        "id": "fullincense",
+        "name": "Full Incense"
+    },
+    "gripclaw": {
+        "kind": "Item",
+        "id": "gripclaw",
+        "name": "Grip Claw"
+    },
+    "griseousorb": {
+        "kind": "Item",
+        "id": "griseousorb",
+        "name": "Griseous Orb"
+    },
+    "habanberry": {
+        "kind": "Item",
+        "id": "habanberry",
+        "name": "Haban Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Dragon"
+        }
+    },
+    "healball": {
+        "kind": "Item",
+        "id": "healball",
+        "name": "Heal Ball"
+    },
+    "heatrock": {
+        "kind": "Item",
+        "id": "heatrock",
+        "name": "Heat Rock"
+    },
+    "icicleplate": {
+        "kind": "Item",
+        "id": "icicleplate",
+        "name": "Icicle Plate"
+    },
+    "icyrock": {
+        "kind": "Item",
+        "id": "icyrock",
+        "name": "Icy Rock"
+    },
+    "insectplate": {
+        "kind": "Item",
+        "id": "insectplate",
+        "name": "Insect Plate"
+    },
+    "ironball": {
+        "kind": "Item",
+        "id": "ironball",
+        "name": "Iron Ball"
+    },
+    "ironplate": {
+        "kind": "Item",
+        "id": "ironplate",
+        "name": "Iron Plate"
+    },
+    "jabocaberry": {
+        "kind": "Item",
+        "id": "jabocaberry",
+        "name": "Jaboca Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Dragon"
+        }
+    },
+    "kasibberry": {
+        "kind": "Item",
+        "id": "kasibberry",
+        "name": "Kasib Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Ghost"
+        }
+    },
+    "kebiaberry": {
+        "kind": "Item",
+        "id": "kebiaberry",
+        "name": "Kebia Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Poison"
+        }
+    },
+    "laggingtail": {
+        "kind": "Item",
+        "id": "laggingtail",
+        "name": "Lagging Tail"
+    },
+    "lifeorb": {
+        "kind": "Item",
+        "id": "lifeorb",
+        "name": "Life Orb"
+    },
+    "lightclay": {
+        "kind": "Item",
+        "id": "lightclay",
+        "name": "Light Clay"
+    },
+    "lustrousorb": {
+        "kind": "Item",
+        "id": "lustrousorb",
+        "name": "Lustrous Orb"
+    },
+    "magmarizer": {
+        "kind": "Item",
+        "id": "magmarizer",
+        "name": "Magmarizer"
+    },
+    "meadowplate": {
+        "kind": "Item",
+        "id": "meadowplate",
+        "name": "Meadow Plate"
+    },
+    "metronome": {
+        "kind": "Item",
+        "id": "metronome",
+        "name": "Metronome"
+    },
+    "micleberry": {
+        "kind": "Item",
+        "id": "micleberry",
+        "name": "Micle Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Rock"
+        }
+    },
+    "mindplate": {
+        "kind": "Item",
+        "id": "mindplate",
+        "name": "Mind Plate"
+    },
+    "muscleband": {
+        "kind": "Item",
+        "id": "muscleband",
+        "name": "Muscle Band"
+    },
+    "occaberry": {
+        "kind": "Item",
+        "id": "occaberry",
+        "name": "Occa Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Fire"
+        }
+    },
+    "oddincense": {
+        "kind": "Item",
+        "id": "oddincense",
+        "name": "Odd Incense"
+    },
+    "ovalstone": {
+        "kind": "Item",
+        "id": "ovalstone",
+        "name": "Oval Stone"
+    },
+    "parkball": {
+        "kind": "Item",
+        "id": "parkball",
+        "name": "Park Ball"
+    },
+    "passhoberry": {
+        "kind": "Item",
+        "id": "passhoberry",
+        "name": "Passho Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Water"
+        }
+    },
+    "payapaberry": {
+        "kind": "Item",
+        "id": "payapaberry",
+        "name": "Payapa Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Psychic"
+        }
+    },
+    "poweranklet": {
+        "kind": "Item",
+        "id": "poweranklet",
+        "name": "Power Anklet"
+    },
+    "powerband": {
+        "kind": "Item",
+        "id": "powerband",
+        "name": "Power Band"
+    },
+    "powerbelt": {
+        "kind": "Item",
+        "id": "powerbelt",
+        "name": "Power Belt"
+    },
+    "powerbracer": {
+        "kind": "Item",
+        "id": "powerbracer",
+        "name": "Power Bracer"
+    },
+    "powerherb": {
+        "kind": "Item",
+        "id": "powerherb",
+        "name": "Power Herb"
+    },
+    "powerlens": {
+        "kind": "Item",
+        "id": "powerlens",
+        "name": "Power Lens"
+    },
+    "powerweight": {
+        "kind": "Item",
+        "id": "powerweight",
+        "name": "Power Weight"
+    },
+    "protector": {
+        "kind": "Item",
+        "id": "protector",
+        "name": "Protector"
+    },
+    "quickball": {
+        "kind": "Item",
+        "id": "quickball",
+        "name": "Quick Ball"
+    },
+    "quickpowder": {
+        "kind": "Item",
+        "id": "quickpowder",
+        "name": "Quick Powder"
+    },
+    "rarebone": {
+        "kind": "Item",
+        "id": "rarebone",
+        "name": "Rare Bone"
+    },
+    "razorclaw": {
+        "kind": "Item",
+        "id": "razorclaw",
+        "name": "Razor Claw"
+    },
+    "razorfang": {
+        "kind": "Item",
+        "id": "razorfang",
+        "name": "Razor Fang"
+    },
+    "reapercloth": {
+        "kind": "Item",
+        "id": "reapercloth",
+        "name": "Reaper Cloth"
+    },
+    "rindoberry": {
+        "kind": "Item",
+        "id": "rindoberry",
+        "name": "Rindo Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Grass"
+        }
+    },
+    "rockincense": {
+        "kind": "Item",
+        "id": "rockincense",
+        "name": "Rock Incense"
+    },
+    "roseincense": {
+        "kind": "Item",
+        "id": "roseincense",
+        "name": "Rose Incense"
+    },
+    "rowapberry": {
+        "kind": "Item",
+        "id": "rowapberry",
+        "name": "Rowap Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Dark"
+        }
+    },
+    "shedshell": {
+        "kind": "Item",
+        "id": "shedshell",
+        "name": "Shed Shell"
+    },
+    "shinystone": {
+        "kind": "Item",
+        "id": "shinystone",
+        "name": "Shiny Stone"
+    },
+    "shucaberry": {
+        "kind": "Item",
+        "id": "shucaberry",
+        "name": "Shuca Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Ground"
+        }
+    },
+    "skullfossil": {
+        "kind": "Item",
+        "id": "skullfossil",
+        "name": "Skull Fossil"
+    },
+    "skyplate": {
+        "kind": "Item",
+        "id": "skyplate",
+        "name": "Sky Plate"
+    },
+    "smoothrock": {
+        "kind": "Item",
+        "id": "smoothrock",
+        "name": "Smooth Rock"
+    },
+    "splashplate": {
+        "kind": "Item",
+        "id": "splashplate",
+        "name": "Splash Plate"
+    },
+    "spookyplate": {
+        "kind": "Item",
+        "id": "spookyplate",
+        "name": "Spooky Plate"
+    },
+    "stickybarb": {
+        "kind": "Item",
+        "id": "stickybarb",
+        "name": "Sticky Barb"
+    },
+    "stoneplate": {
+        "kind": "Item",
+        "id": "stoneplate",
+        "name": "Stone Plate"
+    },
+    "tangaberry": {
+        "kind": "Item",
+        "id": "tangaberry",
+        "name": "Tanga Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Bug"
+        }
+    },
+    "toxicorb": {
+        "kind": "Item",
+        "id": "toxicorb",
+        "name": "Toxic Orb"
+    },
+    "toxicplate": {
+        "kind": "Item",
+        "id": "toxicplate",
+        "name": "Toxic Plate"
+    },
+    "wacanberry": {
+        "kind": "Item",
+        "id": "wacanberry",
+        "name": "Wacan Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Electric"
+        }
+    },
+    "waveincense": {
+        "kind": "Item",
+        "id": "waveincense",
+        "name": "Wave Incense"
+    },
+    "widelens": {
+        "kind": "Item",
+        "id": "widelens",
+        "name": "Wide Lens"
+    },
+    "wiseglasses": {
+        "kind": "Item",
+        "id": "wiseglasses",
+        "name": "Wise Glasses"
+    },
+    "yacheberry": {
+        "kind": "Item",
+        "id": "yacheberry",
+        "name": "Yache Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Ice"
+        }
+    },
+    "zapplate": {
+        "kind": "Item",
+        "id": "zapplate",
+        "name": "Zap Plate"
+    },
+    "zoomlens": {
+        "kind": "Item",
+        "id": "zoomlens",
+        "name": "Zoom Lens"
+    },
+    "absorbbulb": {
+        "kind": "Item",
+        "id": "absorbbulb",
+        "name": "Absorb Bulb"
+    },
+    "airballoon": {
+        "kind": "Item",
+        "id": "airballoon",
+        "name": "Air Balloon"
+    },
+    "bindingband": {
+        "kind": "Item",
+        "id": "bindingband",
+        "name": "Binding Band"
+    },
+    "buggem": {
+        "kind": "Item",
+        "id": "buggem",
+        "name": "Bug Gem"
+    },
+    "burndrive": {
+        "kind": "Item",
+        "id": "burndrive",
+        "name": "Burn Drive"
+    },
+    "cellbattery": {
+        "kind": "Item",
+        "id": "cellbattery",
+        "name": "Cell Battery"
+    },
+    "chilldrive": {
+        "kind": "Item",
+        "id": "chilldrive",
+        "name": "Chill Drive"
+    },
+    "coverfossil": {
+        "kind": "Item",
+        "id": "coverfossil",
+        "name": "Cover Fossil"
+    },
+    "darkgem": {
+        "kind": "Item",
+        "id": "darkgem",
+        "name": "Dark Gem"
+    },
+    "dousedrive": {
+        "kind": "Item",
+        "id": "dousedrive",
+        "name": "Douse Drive"
+    },
+    "dragongem": {
+        "kind": "Item",
+        "id": "dragongem",
+        "name": "Dragon Gem"
+    },
+    "dreamball": {
+        "kind": "Item",
+        "id": "dreamball",
+        "name": "Dream Ball"
+    },
+    "ejectbutton": {
+        "kind": "Item",
+        "id": "ejectbutton",
+        "name": "Eject Button"
+    },
+    "electricgem": {
+        "kind": "Item",
+        "id": "electricgem",
+        "name": "Electric Gem"
+    },
+    "eviolite": {
+        "kind": "Item",
+        "id": "eviolite",
+        "name": "Eviolite"
+    },
+    "fightinggem": {
+        "kind": "Item",
+        "id": "fightinggem",
+        "name": "Fighting Gem"
+    },
+    "firegem": {
+        "kind": "Item",
+        "id": "firegem",
+        "name": "Fire Gem"
+    },
+    "floatstone": {
+        "kind": "Item",
+        "id": "floatstone",
+        "name": "Float Stone"
+    },
+    "flyinggem": {
+        "kind": "Item",
+        "id": "flyinggem",
+        "name": "Flying Gem"
+    },
+    "ghostgem": {
+        "kind": "Item",
+        "id": "ghostgem",
+        "name": "Ghost Gem"
+    },
+    "grassgem": {
+        "kind": "Item",
+        "id": "grassgem",
+        "name": "Grass Gem"
+    },
+    "groundgem": {
+        "kind": "Item",
+        "id": "groundgem",
+        "name": "Ground Gem"
+    },
+    "icegem": {
+        "kind": "Item",
+        "id": "icegem",
+        "name": "Ice Gem"
+    },
+    "normalgem": {
+        "kind": "Item",
+        "id": "normalgem",
+        "name": "Normal Gem"
+    },
+    "plumefossil": {
+        "kind": "Item",
+        "id": "plumefossil",
+        "name": "Plume Fossil"
+    },
+    "poisongem": {
+        "kind": "Item",
+        "id": "poisongem",
+        "name": "Poison Gem"
+    },
+    "prismscale": {
+        "kind": "Item",
+        "id": "prismscale",
+        "name": "Prism Scale"
+    },
+    "psychicgem": {
+        "kind": "Item",
+        "id": "psychicgem",
+        "name": "Psychic Gem"
+    },
+    "redcard": {
+        "kind": "Item",
+        "id": "redcard",
+        "name": "Red Card"
+    },
+    "ringtarget": {
+        "kind": "Item",
+        "id": "ringtarget",
+        "name": "Ring Target"
+    },
+    "rockgem": {
+        "kind": "Item",
+        "id": "rockgem",
+        "name": "Rock Gem"
+    },
+    "rockyhelmet": {
+        "kind": "Item",
+        "id": "rockyhelmet",
+        "name": "Rocky Helmet"
+    },
+    "shockdrive": {
+        "kind": "Item",
+        "id": "shockdrive",
+        "name": "Shock Drive"
+    },
+    "steelgem": {
+        "kind": "Item",
+        "id": "steelgem",
+        "name": "Steel Gem"
+    },
+    "watergem": {
+        "kind": "Item",
+        "id": "watergem",
+        "name": "Water Gem"
+    },
+    "abomasite": {
+        "kind": "Item",
+        "id": "abomasite",
+        "name": "Abomasite",
+        "megaEvolves": "Abomasnow"
+    },
+    "absolite": {
+        "kind": "Item",
+        "id": "absolite",
+        "name": "Absolite",
+        "megaEvolves": "Absol"
+    },
+    "aerodactylite": {
+        "kind": "Item",
+        "id": "aerodactylite",
+        "name": "Aerodactylite",
+        "megaEvolves": "Aerodactyl"
+    },
+    "aggronite": {
+        "kind": "Item",
+        "id": "aggronite",
+        "name": "Aggronite",
+        "megaEvolves": "Aggron"
+    },
+    "alakazite": {
+        "kind": "Item",
+        "id": "alakazite",
+        "name": "Alakazite",
+        "megaEvolves": "Alakazam"
+    },
+    "altarianite": {
+        "kind": "Item",
+        "id": "altarianite",
+        "name": "Altarianite",
+        "megaEvolves": "Altaria"
+    },
+    "ampharosite": {
+        "kind": "Item",
+        "id": "ampharosite",
+        "name": "Ampharosite",
+        "megaEvolves": "Ampharos"
+    },
+    "assaultvest": {
+        "kind": "Item",
+        "id": "assaultvest",
+        "name": "Assault Vest"
+    },
+    "audinite": {
+        "kind": "Item",
+        "id": "audinite",
+        "name": "Audinite",
+        "megaEvolves": "Audino"
+    },
+    "banettite": {
+        "kind": "Item",
+        "id": "banettite",
+        "name": "Banettite",
+        "megaEvolves": "Banette"
+    },
+    "beedrillite": {
+        "kind": "Item",
+        "id": "beedrillite",
+        "name": "Beedrillite",
+        "megaEvolves": "Beedrill"
+    },
+    "blastoisinite": {
+        "kind": "Item",
+        "id": "blastoisinite",
+        "name": "Blastoisinite",
+        "megaEvolves": "Blastoise"
+    },
+    "blazikenite": {
+        "kind": "Item",
+        "id": "blazikenite",
+        "name": "Blazikenite",
+        "megaEvolves": "Blaziken"
+    },
+    "blueorb": {
+        "kind": "Item",
+        "id": "blueorb",
+        "name": "Blue Orb"
+    },
+    "cameruptite": {
+        "kind": "Item",
+        "id": "cameruptite",
+        "name": "Cameruptite",
+        "megaEvolves": "Camerupt"
+    },
+    "charizarditex": {
+        "kind": "Item",
+        "id": "charizarditex",
+        "name": "Charizardite X",
+        "megaEvolves": "Charizard"
+    },
+    "charizarditey": {
+        "kind": "Item",
+        "id": "charizarditey",
+        "name": "Charizardite Y",
+        "megaEvolves": "Charizard"
+    },
+    "crucibellite": {
+        "kind": "Item",
+        "id": "crucibellite",
+        "name": "Crucibellite",
+        "megaEvolves": "Crucibelle"
+    },
+    "diancite": {
+        "kind": "Item",
+        "id": "diancite",
+        "name": "Diancite",
+        "megaEvolves": "Diancie"
+    },
+    "fairygem": {
+        "kind": "Item",
+        "id": "fairygem",
+        "name": "Fairy Gem"
+    },
+    "galladite": {
+        "kind": "Item",
+        "id": "galladite",
+        "name": "Galladite",
+        "megaEvolves": "Gallade"
+    },
+    "garchompite": {
+        "kind": "Item",
+        "id": "garchompite",
+        "name": "Garchompite",
+        "megaEvolves": "Garchomp"
+    },
+    "gardevoirite": {
+        "kind": "Item",
+        "id": "gardevoirite",
+        "name": "Gardevoirite",
+        "megaEvolves": "Gardevoir"
+    },
+    "gengarite": {
+        "kind": "Item",
+        "id": "gengarite",
+        "name": "Gengarite",
+        "megaEvolves": "Gengar"
+    },
+    "glalitite": {
+        "kind": "Item",
+        "id": "glalitite",
+        "name": "Glalitite",
+        "megaEvolves": "Glalie"
+    },
+    "gyaradosite": {
+        "kind": "Item",
+        "id": "gyaradosite",
+        "name": "Gyaradosite",
+        "megaEvolves": "Gyarados"
+    },
+    "heracronite": {
+        "kind": "Item",
+        "id": "heracronite",
+        "name": "Heracronite",
+        "megaEvolves": "Heracross"
+    },
+    "houndoominite": {
+        "kind": "Item",
+        "id": "houndoominite",
+        "name": "Houndoominite",
+        "megaEvolves": "Houndoom"
+    },
+    "jawfossil": {
+        "kind": "Item",
+        "id": "jawfossil",
+        "name": "Jaw Fossil"
+    },
+    "kangaskhanite": {
+        "kind": "Item",
+        "id": "kangaskhanite",
+        "name": "Kangaskhanite",
+        "megaEvolves": "Kangaskhan"
+    },
+    "keeberry": {
+        "kind": "Item",
+        "id": "keeberry",
+        "name": "Kee Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Fairy"
+        }
+    },
+    "latiasite": {
+        "kind": "Item",
+        "id": "latiasite",
+        "name": "Latiasite",
+        "megaEvolves": "Latias"
+    },
+    "latiosite": {
+        "kind": "Item",
+        "id": "latiosite",
+        "name": "Latiosite",
+        "megaEvolves": "Latios"
+    },
+    "lopunnite": {
+        "kind": "Item",
+        "id": "lopunnite",
+        "name": "Lopunnite",
+        "megaEvolves": "Lopunny"
+    },
+    "lucarionite": {
+        "kind": "Item",
+        "id": "lucarionite",
+        "name": "Lucarionite",
+        "megaEvolves": "Lucario"
+    },
+    "luminousmoss": {
+        "kind": "Item",
+        "id": "luminousmoss",
+        "name": "Luminous Moss"
+    },
+    "manectite": {
+        "kind": "Item",
+        "id": "manectite",
+        "name": "Manectite",
+        "megaEvolves": "Manectric"
+    },
+    "marangaberry": {
+        "kind": "Item",
+        "id": "marangaberry",
+        "name": "Maranga Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 100,
+            "type": "Dark"
+        }
+    },
+    "mawilite": {
+        "kind": "Item",
+        "id": "mawilite",
+        "name": "Mawilite",
+        "megaEvolves": "Mawile"
+    },
+    "medichamite": {
+        "kind": "Item",
+        "id": "medichamite",
+        "name": "Medichamite",
+        "megaEvolves": "Medicham"
+    },
+    "metagrossite": {
+        "kind": "Item",
+        "id": "metagrossite",
+        "name": "Metagrossite",
+        "megaEvolves": "Metagross"
+    },
+    "mewtwonitex": {
+        "kind": "Item",
+        "id": "mewtwonitex",
+        "name": "Mewtwonite X",
+        "megaEvolves": "Mewtwo"
+    },
+    "mewtwonitey": {
+        "kind": "Item",
+        "id": "mewtwonitey",
+        "name": "Mewtwonite Y",
+        "megaEvolves": "Mewtwo"
+    },
+    "pidgeotite": {
+        "kind": "Item",
+        "id": "pidgeotite",
+        "name": "Pidgeotite",
+        "megaEvolves": "Pidgeot"
+    },
+    "pinsirite": {
+        "kind": "Item",
+        "id": "pinsirite",
+        "name": "Pinsirite",
+        "megaEvolves": "Pinsir"
+    },
+    "pixieplate": {
+        "kind": "Item",
+        "id": "pixieplate",
+        "name": "Pixie Plate"
+    },
+    "redorb": {
+        "kind": "Item",
+        "id": "redorb",
+        "name": "Red Orb"
+    },
+    "roseliberry": {
+        "kind": "Item",
+        "id": "roseliberry",
+        "name": "Roseli Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Fairy"
+        }
+    },
+    "sablenite": {
+        "kind": "Item",
+        "id": "sablenite",
+        "name": "Sablenite",
+        "megaEvolves": "Sableye"
+    },
+    "sachet": {
+        "kind": "Item",
+        "id": "sachet",
+        "name": "Sachet"
+    },
+    "safetygoggles": {
+        "kind": "Item",
+        "id": "safetygoggles",
+        "name": "Safety Goggles"
+    },
+    "sailfossil": {
+        "kind": "Item",
+        "id": "sailfossil",
+        "name": "Sail Fossil"
+    },
+    "salamencite": {
+        "kind": "Item",
+        "id": "salamencite",
+        "name": "Salamencite",
+        "megaEvolves": "Salamence"
+    },
+    "sceptilite": {
+        "kind": "Item",
+        "id": "sceptilite",
+        "name": "Sceptilite",
+        "megaEvolves": "Sceptile"
+    },
+    "scizorite": {
+        "kind": "Item",
+        "id": "scizorite",
+        "name": "Scizorite",
+        "megaEvolves": "Scizor"
+    },
+    "sharpedonite": {
+        "kind": "Item",
+        "id": "sharpedonite",
+        "name": "Sharpedonite",
+        "megaEvolves": "Sharpedo"
+    },
+    "slowbronite": {
+        "kind": "Item",
+        "id": "slowbronite",
+        "name": "Slowbronite",
+        "megaEvolves": "Slowbro"
+    },
+    "snowball": {
+        "kind": "Item",
+        "id": "snowball",
+        "name": "Snowball"
+    },
+    "steelixite": {
+        "kind": "Item",
+        "id": "steelixite",
+        "name": "Steelixite",
+        "megaEvolves": "Steelix"
+    },
+    "swampertite": {
+        "kind": "Item",
+        "id": "swampertite",
+        "name": "Swampertite",
+        "megaEvolves": "Swampert"
+    },
+    "tyranitarite": {
+        "kind": "Item",
+        "id": "tyranitarite",
+        "name": "Tyranitarite",
+        "megaEvolves": "Tyranitar"
+    },
+    "venusaurite": {
+        "kind": "Item",
+        "id": "venusaurite",
+        "name": "Venusaurite",
+        "megaEvolves": "Venusaur"
+    },
+    "weaknesspolicy": {
+        "kind": "Item",
+        "id": "weaknesspolicy",
+        "name": "Weakness Policy"
+    },
+    "whippeddream": {
+        "kind": "Item",
+        "id": "whippeddream",
+        "name": "Whipped Dream"
+    },
+    "adrenalineorb": {
+        "kind": "Item",
+        "id": "adrenalineorb",
+        "name": "Adrenaline Orb"
+    },
+    "aloraichiumz": {
+        "kind": "Item",
+        "id": "aloraichiumz",
+        "name": "Aloraichium Z"
+    },
+    "beastball": {
+        "kind": "Item",
+        "id": "beastball",
+        "name": "Beast Ball"
+    },
+    "bottlecap": {
+        "kind": "Item",
+        "id": "bottlecap",
+        "name": "Bottle Cap"
+    },
+    "bugmemory": {
+        "kind": "Item",
+        "id": "bugmemory",
+        "name": "Bug Memory"
+    },
+    "buginiumz": {
+        "kind": "Item",
+        "id": "buginiumz",
+        "name": "Buginium Z"
+    },
+    "darkmemory": {
+        "kind": "Item",
+        "id": "darkmemory",
+        "name": "Dark Memory"
+    },
+    "darkiniumz": {
+        "kind": "Item",
+        "id": "darkiniumz",
+        "name": "Darkinium Z"
+    },
+    "decidiumz": {
+        "kind": "Item",
+        "id": "decidiumz",
+        "name": "Decidium Z"
+    },
+    "dragonmemory": {
+        "kind": "Item",
+        "id": "dragonmemory",
+        "name": "Dragon Memory"
+    },
+    "dragoniumz": {
+        "kind": "Item",
+        "id": "dragoniumz",
+        "name": "Dragonium Z"
+    },
+    "eeviumz": {
+        "kind": "Item",
+        "id": "eeviumz",
+        "name": "Eevium Z"
+    },
+    "electricmemory": {
+        "kind": "Item",
+        "id": "electricmemory",
+        "name": "Electric Memory"
+    },
+    "electricseed": {
+        "kind": "Item",
+        "id": "electricseed",
+        "name": "Electric Seed"
+    },
+    "electriumz": {
+        "kind": "Item",
+        "id": "electriumz",
+        "name": "Electrium Z"
+    },
+    "fairiumz": {
+        "kind": "Item",
+        "id": "fairiumz",
+        "name": "Fairium Z"
+    },
+    "fairymemory": {
+        "kind": "Item",
+        "id": "fairymemory",
+        "name": "Fairy Memory"
+    },
+    "fightingmemory": {
+        "kind": "Item",
+        "id": "fightingmemory",
+        "name": "Fighting Memory"
+    },
+    "fightiniumz": {
+        "kind": "Item",
+        "id": "fightiniumz",
+        "name": "Fightinium Z"
+    },
+    "firememory": {
+        "kind": "Item",
+        "id": "firememory",
+        "name": "Fire Memory"
+    },
+    "firiumz": {
+        "kind": "Item",
+        "id": "firiumz",
+        "name": "Firium Z"
+    },
+    "flyingmemory": {
+        "kind": "Item",
+        "id": "flyingmemory",
+        "name": "Flying Memory"
+    },
+    "flyiniumz": {
+        "kind": "Item",
+        "id": "flyiniumz",
+        "name": "Flyinium Z"
+    },
+    "ghostmemory": {
+        "kind": "Item",
+        "id": "ghostmemory",
+        "name": "Ghost Memory"
+    },
+    "ghostiumz": {
+        "kind": "Item",
+        "id": "ghostiumz",
+        "name": "Ghostium Z"
+    },
+    "goldbottlecap": {
+        "kind": "Item",
+        "id": "goldbottlecap",
+        "name": "Gold Bottle Cap"
+    },
+    "grassmemory": {
+        "kind": "Item",
+        "id": "grassmemory",
+        "name": "Grass Memory"
+    },
+    "grassiumz": {
+        "kind": "Item",
+        "id": "grassiumz",
+        "name": "Grassium Z"
+    },
+    "grassyseed": {
+        "kind": "Item",
+        "id": "grassyseed",
+        "name": "Grassy Seed"
+    },
+    "groundmemory": {
+        "kind": "Item",
+        "id": "groundmemory",
+        "name": "Ground Memory"
+    },
+    "groundiumz": {
+        "kind": "Item",
+        "id": "groundiumz",
+        "name": "Groundium Z"
+    },
+    "icememory": {
+        "kind": "Item",
+        "id": "icememory",
+        "name": "Ice Memory"
+    },
+    "icestone": {
+        "kind": "Item",
+        "id": "icestone",
+        "name": "Ice Stone"
+    },
+    "iciumz": {
+        "kind": "Item",
+        "id": "iciumz",
+        "name": "Icium Z"
+    },
+    "inciniumz": {
+        "kind": "Item",
+        "id": "inciniumz",
+        "name": "Incinium Z"
+    },
+    "kommoniumz": {
+        "kind": "Item",
+        "id": "kommoniumz",
+        "name": "Kommonium Z"
+    },
+    "lunaliumz": {
+        "kind": "Item",
+        "id": "lunaliumz",
+        "name": "Lunalium Z"
+    },
+    "lycaniumz": {
+        "kind": "Item",
+        "id": "lycaniumz",
+        "name": "Lycanium Z"
+    },
+    "marshadiumz": {
+        "kind": "Item",
+        "id": "marshadiumz",
+        "name": "Marshadium Z"
+    },
+    "mewniumz": {
+        "kind": "Item",
+        "id": "mewniumz",
+        "name": "Mewnium Z"
+    },
+    "mimikiumz": {
+        "kind": "Item",
+        "id": "mimikiumz",
+        "name": "Mimikium Z"
+    },
+    "mistyseed": {
+        "kind": "Item",
+        "id": "mistyseed",
+        "name": "Misty Seed"
+    },
+    "normaliumz": {
+        "kind": "Item",
+        "id": "normaliumz",
+        "name": "Normalium Z"
+    },
+    "pikaniumz": {
+        "kind": "Item",
+        "id": "pikaniumz",
+        "name": "Pikanium Z"
+    },
+    "pikashuniumz": {
+        "kind": "Item",
+        "id": "pikashuniumz",
+        "name": "Pikashunium Z"
+    },
+    "poisonmemory": {
+        "kind": "Item",
+        "id": "poisonmemory",
+        "name": "Poison Memory"
+    },
+    "poisoniumz": {
+        "kind": "Item",
+        "id": "poisoniumz",
+        "name": "Poisonium Z"
+    },
+    "primariumz": {
+        "kind": "Item",
+        "id": "primariumz",
+        "name": "Primarium Z"
+    },
+    "protectivepads": {
+        "kind": "Item",
+        "id": "protectivepads",
+        "name": "Protective Pads"
+    },
+    "psychicmemory": {
+        "kind": "Item",
+        "id": "psychicmemory",
+        "name": "Psychic Memory"
+    },
+    "psychicseed": {
+        "kind": "Item",
+        "id": "psychicseed",
+        "name": "Psychic Seed"
+    },
+    "psychiumz": {
+        "kind": "Item",
+        "id": "psychiumz",
+        "name": "Psychium Z"
+    },
+    "rockmemory": {
+        "kind": "Item",
+        "id": "rockmemory",
+        "name": "Rock Memory"
+    },
+    "rockiumz": {
+        "kind": "Item",
+        "id": "rockiumz",
+        "name": "Rockium Z"
+    },
+    "snorliumz": {
+        "kind": "Item",
+        "id": "snorliumz",
+        "name": "Snorlium Z"
+    },
+    "solganiumz": {
+        "kind": "Item",
+        "id": "solganiumz",
+        "name": "Solganium Z"
+    },
+    "steelmemory": {
+        "kind": "Item",
+        "id": "steelmemory",
+        "name": "Steel Memory"
+    },
+    "steeliumz": {
+        "kind": "Item",
+        "id": "steeliumz",
+        "name": "Steelium Z"
+    },
+    "tapuniumz": {
+        "kind": "Item",
+        "id": "tapuniumz",
+        "name": "Tapunium Z"
+    },
+    "terrainextender": {
+        "kind": "Item",
+        "id": "terrainextender",
+        "name": "Terrain Extender"
+    },
+    "ultranecroziumz": {
+        "kind": "Item",
+        "id": "ultranecroziumz",
+        "name": "Ultranecrozium Z"
+    },
+    "watermemory": {
+        "kind": "Item",
+        "id": "watermemory",
+        "name": "Water Memory"
+    },
+    "wateriumz": {
+        "kind": "Item",
+        "id": "wateriumz",
+        "name": "Waterium Z"
+    },
+    "berrysweet": {
+        "kind": "Item",
+        "id": "berrysweet",
+        "name": "Berry Sweet"
+    },
+    "blunderpolicy": {
+        "kind": "Item",
+        "id": "blunderpolicy",
+        "name": "Blunder Policy"
+    },
+    "chippedpot": {
+        "kind": "Item",
+        "id": "chippedpot",
+        "name": "Chipped Pot"
+    },
+    "cloversweet": {
+        "kind": "Item",
+        "id": "cloversweet",
+        "name": "Clover Sweet"
+    },
+    "crackedpot": {
+        "kind": "Item",
+        "id": "crackedpot",
+        "name": "Cracked Pot"
+    },
+    "ejectpack": {
+        "kind": "Item",
+        "id": "ejectpack",
+        "name": "Eject Pack"
+    },
+    "flowersweet": {
+        "kind": "Item",
+        "id": "flowersweet",
+        "name": "Flower Sweet"
+    },
+    "fossilizedbird": {
+        "kind": "Item",
+        "id": "fossilizedbird",
+        "name": "Fossilized Bird"
+    },
+    "fossilizeddino": {
+        "kind": "Item",
+        "id": "fossilizeddino",
+        "name": "Fossilized Dino"
+    },
+    "fossilizeddrake": {
+        "kind": "Item",
+        "id": "fossilizeddrake",
+        "name": "Fossilized Drake"
+    },
+    "fossilizedfish": {
+        "kind": "Item",
+        "id": "fossilizedfish",
+        "name": "Fossilized Fish"
+    },
+    "galaricacuff": {
+        "kind": "Item",
+        "id": "galaricacuff",
+        "name": "Galarica Cuff"
+    },
+    "galaricawreath": {
+        "kind": "Item",
+        "id": "galaricawreath",
+        "name": "Galarica Wreath"
+    },
+    "heavydutyboots": {
+        "kind": "Item",
+        "id": "heavydutyboots",
+        "name": "Heavy-Duty Boots"
+    },
+    "leek": {
+        "kind": "Item",
+        "id": "leek",
+        "name": "Leek"
+    },
+    "lovesweet": {
+        "kind": "Item",
+        "id": "lovesweet",
+        "name": "Love Sweet"
+    },
+    "ribbonsweet": {
+        "kind": "Item",
+        "id": "ribbonsweet",
+        "name": "Ribbon Sweet"
+    },
+    "roomservice": {
+        "kind": "Item",
+        "id": "roomservice",
+        "name": "Room Service"
+    },
+    "rustedshield": {
+        "kind": "Item",
+        "id": "rustedshield",
+        "name": "Rusted Shield"
+    },
+    "rustedsword": {
+        "kind": "Item",
+        "id": "rustedsword",
+        "name": "Rusted Sword"
+    },
+    "starsweet": {
+        "kind": "Item",
+        "id": "starsweet",
+        "name": "Star Sweet"
+    },
+    "strawberrysweet": {
+        "kind": "Item",
+        "id": "strawberrysweet",
+        "name": "Strawberry Sweet"
+    },
+    "sweetapple": {
+        "kind": "Item",
+        "id": "sweetapple",
+        "name": "Sweet Apple"
+    },
+    "tartapple": {
+        "kind": "Item",
+        "id": "tartapple",
+        "name": "Tart Apple"
+    },
+    "throatspray": {
+        "kind": "Item",
+        "id": "throatspray",
+        "name": "Throat Spray"
+    },
+    "tr00": {
+        "kind": "Item",
+        "id": "tr00",
+        "name": "TR00"
+    },
+    "tr01": {
+        "kind": "Item",
+        "id": "tr01",
+        "name": "TR01"
+    },
+    "tr02": {
+        "kind": "Item",
+        "id": "tr02",
+        "name": "TR02"
+    },
+    "tr03": {
+        "kind": "Item",
+        "id": "tr03",
+        "name": "TR03"
+    },
+    "tr04": {
+        "kind": "Item",
+        "id": "tr04",
+        "name": "TR04"
+    },
+    "tr05": {
+        "kind": "Item",
+        "id": "tr05",
+        "name": "TR05"
+    },
+    "tr06": {
+        "kind": "Item",
+        "id": "tr06",
+        "name": "TR06"
+    },
+    "tr07": {
+        "kind": "Item",
+        "id": "tr07",
+        "name": "TR07"
+    },
+    "tr08": {
+        "kind": "Item",
+        "id": "tr08",
+        "name": "TR08"
+    },
+    "tr09": {
+        "kind": "Item",
+        "id": "tr09",
+        "name": "TR09"
+    },
+    "tr10": {
+        "kind": "Item",
+        "id": "tr10",
+        "name": "TR10"
+    },
+    "tr11": {
+        "kind": "Item",
+        "id": "tr11",
+        "name": "TR11"
+    },
+    "tr12": {
+        "kind": "Item",
+        "id": "tr12",
+        "name": "TR12"
+    },
+    "tr13": {
+        "kind": "Item",
+        "id": "tr13",
+        "name": "TR13"
+    },
+    "tr14": {
+        "kind": "Item",
+        "id": "tr14",
+        "name": "TR14"
+    },
+    "tr15": {
+        "kind": "Item",
+        "id": "tr15",
+        "name": "TR15"
+    },
+    "tr16": {
+        "kind": "Item",
+        "id": "tr16",
+        "name": "TR16"
+    },
+    "tr17": {
+        "kind": "Item",
+        "id": "tr17",
+        "name": "TR17"
+    },
+    "tr18": {
+        "kind": "Item",
+        "id": "tr18",
+        "name": "TR18"
+    },
+    "tr19": {
+        "kind": "Item",
+        "id": "tr19",
+        "name": "TR19"
+    },
+    "tr20": {
+        "kind": "Item",
+        "id": "tr20",
+        "name": "TR20"
+    },
+    "tr21": {
+        "kind": "Item",
+        "id": "tr21",
+        "name": "TR21"
+    },
+    "tr22": {
+        "kind": "Item",
+        "id": "tr22",
+        "name": "TR22"
+    },
+    "tr23": {
+        "kind": "Item",
+        "id": "tr23",
+        "name": "TR23"
+    },
+    "tr24": {
+        "kind": "Item",
+        "id": "tr24",
+        "name": "TR24"
+    },
+    "tr25": {
+        "kind": "Item",
+        "id": "tr25",
+        "name": "TR25"
+    },
+    "tr26": {
+        "kind": "Item",
+        "id": "tr26",
+        "name": "TR26"
+    },
+    "tr27": {
+        "kind": "Item",
+        "id": "tr27",
+        "name": "TR27"
+    },
+    "tr28": {
+        "kind": "Item",
+        "id": "tr28",
+        "name": "TR28"
+    },
+    "tr29": {
+        "kind": "Item",
+        "id": "tr29",
+        "name": "TR29"
+    },
+    "tr30": {
+        "kind": "Item",
+        "id": "tr30",
+        "name": "TR30"
+    },
+    "tr31": {
+        "kind": "Item",
+        "id": "tr31",
+        "name": "TR31"
+    },
+    "tr32": {
+        "kind": "Item",
+        "id": "tr32",
+        "name": "TR32"
+    },
+    "tr33": {
+        "kind": "Item",
+        "id": "tr33",
+        "name": "TR33"
+    },
+    "tr34": {
+        "kind": "Item",
+        "id": "tr34",
+        "name": "TR34"
+    },
+    "tr35": {
+        "kind": "Item",
+        "id": "tr35",
+        "name": "TR35"
+    },
+    "tr36": {
+        "kind": "Item",
+        "id": "tr36",
+        "name": "TR36"
+    },
+    "tr37": {
+        "kind": "Item",
+        "id": "tr37",
+        "name": "TR37"
+    },
+    "tr38": {
+        "kind": "Item",
+        "id": "tr38",
+        "name": "TR38"
+    },
+    "tr39": {
+        "kind": "Item",
+        "id": "tr39",
+        "name": "TR39"
+    },
+    "tr40": {
+        "kind": "Item",
+        "id": "tr40",
+        "name": "TR40"
+    },
+    "tr41": {
+        "kind": "Item",
+        "id": "tr41",
+        "name": "TR41"
+    },
+    "tr42": {
+        "kind": "Item",
+        "id": "tr42",
+        "name": "TR42"
+    },
+    "tr43": {
+        "kind": "Item",
+        "id": "tr43",
+        "name": "TR43"
+    },
+    "tr44": {
+        "kind": "Item",
+        "id": "tr44",
+        "name": "TR44"
+    },
+    "tr45": {
+        "kind": "Item",
+        "id": "tr45",
+        "name": "TR45"
+    },
+    "tr46": {
+        "kind": "Item",
+        "id": "tr46",
+        "name": "TR46"
+    },
+    "tr47": {
+        "kind": "Item",
+        "id": "tr47",
+        "name": "TR47"
+    },
+    "tr48": {
+        "kind": "Item",
+        "id": "tr48",
+        "name": "TR48"
+    },
+    "tr49": {
+        "kind": "Item",
+        "id": "tr49",
+        "name": "TR49"
+    },
+    "tr50": {
+        "kind": "Item",
+        "id": "tr50",
+        "name": "TR50"
+    },
+    "tr51": {
+        "kind": "Item",
+        "id": "tr51",
+        "name": "TR51"
+    },
+    "tr52": {
+        "kind": "Item",
+        "id": "tr52",
+        "name": "TR52"
+    },
+    "tr53": {
+        "kind": "Item",
+        "id": "tr53",
+        "name": "TR53"
+    },
+    "tr54": {
+        "kind": "Item",
+        "id": "tr54",
+        "name": "TR54"
+    },
+    "tr55": {
+        "kind": "Item",
+        "id": "tr55",
+        "name": "TR55"
+    },
+    "tr56": {
+        "kind": "Item",
+        "id": "tr56",
+        "name": "TR56"
+    },
+    "tr57": {
+        "kind": "Item",
+        "id": "tr57",
+        "name": "TR57"
+    },
+    "tr58": {
+        "kind": "Item",
+        "id": "tr58",
+        "name": "TR58"
+    },
+    "tr59": {
+        "kind": "Item",
+        "id": "tr59",
+        "name": "TR59"
+    },
+    "tr60": {
+        "kind": "Item",
+        "id": "tr60",
+        "name": "TR60"
+    },
+    "tr61": {
+        "kind": "Item",
+        "id": "tr61",
+        "name": "TR61"
+    },
+    "tr62": {
+        "kind": "Item",
+        "id": "tr62",
+        "name": "TR62"
+    },
+    "tr63": {
+        "kind": "Item",
+        "id": "tr63",
+        "name": "TR63"
+    },
+    "tr64": {
+        "kind": "Item",
+        "id": "tr64",
+        "name": "TR64"
+    },
+    "tr65": {
+        "kind": "Item",
+        "id": "tr65",
+        "name": "TR65"
+    },
+    "tr66": {
+        "kind": "Item",
+        "id": "tr66",
+        "name": "TR66"
+    },
+    "tr67": {
+        "kind": "Item",
+        "id": "tr67",
+        "name": "TR67"
+    },
+    "tr68": {
+        "kind": "Item",
+        "id": "tr68",
+        "name": "TR68"
+    },
+    "tr69": {
+        "kind": "Item",
+        "id": "tr69",
+        "name": "TR69"
+    },
+    "tr70": {
+        "kind": "Item",
+        "id": "tr70",
+        "name": "TR70"
+    },
+    "tr71": {
+        "kind": "Item",
+        "id": "tr71",
+        "name": "TR71"
+    },
+    "tr72": {
+        "kind": "Item",
+        "id": "tr72",
+        "name": "TR72"
+    },
+    "tr73": {
+        "kind": "Item",
+        "id": "tr73",
+        "name": "TR73"
+    },
+    "tr74": {
+        "kind": "Item",
+        "id": "tr74",
+        "name": "TR74"
+    },
+    "tr75": {
+        "kind": "Item",
+        "id": "tr75",
+        "name": "TR75"
+    },
+    "tr76": {
+        "kind": "Item",
+        "id": "tr76",
+        "name": "TR76"
+    },
+    "tr77": {
+        "kind": "Item",
+        "id": "tr77",
+        "name": "TR77"
+    },
+    "tr78": {
+        "kind": "Item",
+        "id": "tr78",
+        "name": "TR78"
+    },
+    "tr79": {
+        "kind": "Item",
+        "id": "tr79",
+        "name": "TR79"
+    },
+    "tr80": {
+        "kind": "Item",
+        "id": "tr80",
+        "name": "TR80"
+    },
+    "tr81": {
+        "kind": "Item",
+        "id": "tr81",
+        "name": "TR81"
+    },
+    "tr82": {
+        "kind": "Item",
+        "id": "tr82",
+        "name": "TR82"
+    },
+    "tr83": {
+        "kind": "Item",
+        "id": "tr83",
+        "name": "TR83"
+    },
+    "tr84": {
+        "kind": "Item",
+        "id": "tr84",
+        "name": "TR84"
+    },
+    "tr85": {
+        "kind": "Item",
+        "id": "tr85",
+        "name": "TR85"
+    },
+    "tr86": {
+        "kind": "Item",
+        "id": "tr86",
+        "name": "TR86"
+    },
+    "tr87": {
+        "kind": "Item",
+        "id": "tr87",
+        "name": "TR87"
+    },
+    "tr88": {
+        "kind": "Item",
+        "id": "tr88",
+        "name": "TR88"
+    },
+    "tr89": {
+        "kind": "Item",
+        "id": "tr89",
+        "name": "TR89"
+    },
+    "tr90": {
+        "kind": "Item",
+        "id": "tr90",
+        "name": "TR90"
+    },
+    "tr91": {
+        "kind": "Item",
+        "id": "tr91",
+        "name": "TR91"
+    },
+    "tr92": {
+        "kind": "Item",
+        "id": "tr92",
+        "name": "TR92"
+    },
+    "tr93": {
+        "kind": "Item",
+        "id": "tr93",
+        "name": "TR93"
+    },
+    "tr94": {
+        "kind": "Item",
+        "id": "tr94",
+        "name": "TR94"
+    },
+    "tr95": {
+        "kind": "Item",
+        "id": "tr95",
+        "name": "TR95"
+    },
+    "tr96": {
+        "kind": "Item",
+        "id": "tr96",
+        "name": "TR96"
+    },
+    "tr97": {
+        "kind": "Item",
+        "id": "tr97",
+        "name": "TR97"
+    },
+    "tr98": {
+        "kind": "Item",
+        "id": "tr98",
+        "name": "TR98"
+    },
+    "tr99": {
+        "kind": "Item",
+        "id": "tr99",
+        "name": "TR99"
+    },
+    "utilityumbrella": {
+        "kind": "Item",
+        "id": "utilityumbrella",
+        "name": "Utility Umbrella"
+    },
+    "vilevial": {
+        "kind": "Item",
+        "id": "vilevial",
+        "name": "Vile Vial"
+    },
+    "berry": {
+        "kind": "Item",
+        "id": "berry",
+        "name": "Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Poison"
+        }
+    },
+    "berserkgene": {
+        "kind": "Item",
+        "id": "berserkgene",
+        "name": "Berserk Gene"
+    },
+    "bitterberry": {
+        "kind": "Item",
+        "id": "bitterberry",
+        "name": "Bitter Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Ground"
+        }
+    },
+    "burntberry": {
+        "kind": "Item",
+        "id": "burntberry",
+        "name": "Burnt Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Ice"
+        }
+    },
+    "iceberry": {
+        "kind": "Item",
+        "id": "iceberry",
+        "name": "Ice Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Grass"
+        }
+    },
+    "mintberry": {
+        "kind": "Item",
+        "id": "mintberry",
+        "name": "Mint Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Water"
+        }
+    },
+    "miracleberry": {
+        "kind": "Item",
+        "id": "miracleberry",
+        "name": "Miracle Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Flying"
+        }
+    },
+    "mysteryberry": {
+        "kind": "Item",
+        "id": "mysteryberry",
+        "name": "Mystery Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Fighting"
+        }
+    },
+    "przcureberry": {
+        "kind": "Item",
+        "id": "przcureberry",
+        "name": "PRZ Cure Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Fire"
+        }
+    },
+    "goldberry": {
+        "kind": "Item",
+        "id": "goldberry",
+        "name": "Gold Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Psychic"
+        }
+    },
+    "pinkbow": {
+        "kind": "Item",
+        "id": "pinkbow",
+        "name": "Pink Bow"
+    },
+    "polkadotbow": {
+        "kind": "Item",
+        "id": "polkadotbow",
+        "name": "Polkadot Bow"
+    },
+    "psncureberry": {
+        "kind": "Item",
+        "id": "psncureberry",
+        "name": "PSN Cure Berry",
+        "isBerry": true,
+        "naturalGift": {
+            "basePower": 80,
+            "type": "Electric"
+        }
+    },
+    "oldamber": {
+        "kind": "Item",
+        "id": "oldamber",
+        "name": "Old Amber"
+    },
+    "barbaracite": {
+        "kind": "Item",
+        "id": "barbaracite",
+        "name": "Barbaracite",
+        "megaEvolves": "Barbaracle"
+    },
+    "chandelurite": {
+        "kind": "Item",
+        "id": "chandelurite",
+        "name": "Chandelurite",
+        "megaEvolves": "Chandelure"
+    },
+    "chesnaughtite": {
+        "kind": "Item",
+        "id": "chesnaughtite",
+        "name": "Chesnaughtite",
+        "megaEvolves": "Chesnaught"
+    },
+    "clefablite": {
+        "kind": "Item",
+        "id": "clefablite",
+        "name": "Clefablite",
+        "megaEvolves": "Clefable"
+    },
+    "delphoxite": {
+        "kind": "Item",
+        "id": "delphoxite",
+        "name": "Delphoxite",
+        "megaEvolves": "Delphox"
+    },
+    "dragalgite": {
+        "kind": "Item",
+        "id": "dragalgite",
+        "name": "Dragalgite",
+        "megaEvolves": "Dragalge"
+    },
+    "dragoninite": {
+        "kind": "Item",
+        "id": "dragoninite",
+        "name": "Dragoninite",
+        "megaEvolves": "Dragonite"
+    },
+    "drampanite": {
+        "kind": "Item",
+        "id": "drampanite",
+        "name": "Drampanite",
+        "megaEvolves": "Drampa"
+    },
+    "eelektrossite": {
+        "kind": "Item",
+        "id": "eelektrossite",
+        "name": "Eelektrossite",
+        "megaEvolves": "Eelektross"
+    },
+    "emboarite": {
+        "kind": "Item",
+        "id": "emboarite",
+        "name": "Emboarite",
+        "megaEvolves": "Emboar"
+    },
+    "excadrite": {
+        "kind": "Item",
+        "id": "excadrite",
+        "name": "Excadrite",
+        "megaEvolves": "Excadrill"
+    },
+    "falinksite": {
+        "kind": "Item",
+        "id": "falinksite",
+        "name": "Falinksite",
+        "megaEvolves": "Falinks"
+    },
+    "feraligite": {
+        "kind": "Item",
+        "id": "feraligite",
+        "name": "Feraligite",
+        "megaEvolves": "Feraligatr"
+    },
+    "floettite": {
+        "kind": "Item",
+        "id": "floettite",
+        "name": "Floettite",
+        "megaEvolves": "Floette-Eternal"
+    },
+    "froslassite": {
+        "kind": "Item",
+        "id": "froslassite",
+        "name": "Froslassite",
+        "megaEvolves": "Froslass"
+    },
+    "greninjite": {
+        "kind": "Item",
+        "id": "greninjite",
+        "name": "Greninjite",
+        "megaEvolves": "Greninja"
+    },
+    "hawluchanite": {
+        "kind": "Item",
+        "id": "hawluchanite",
+        "name": "Hawluchanite",
+        "megaEvolves": "Hawlucha"
+    },
+    "malmarite": {
+        "kind": "Item",
+        "id": "malmarite",
+        "name": "Malmarite",
+        "megaEvolves": "Malamar"
+    },
+    "meganiumite": {
+        "kind": "Item",
+        "id": "meganiumite",
+        "name": "Meganiumite",
+        "megaEvolves": "Meganium"
+    },
+    "pyroarite": {
+        "kind": "Item",
+        "id": "pyroarite",
+        "name": "Pyroarite",
+        "megaEvolves": "Pyroar"
+    },
+    "scolipite": {
+        "kind": "Item",
+        "id": "scolipite",
+        "name": "Scolipite",
+        "megaEvolves": "Scolipede"
+    },
+    "scraftinite": {
+        "kind": "Item",
+        "id": "scraftinite",
+        "name": "Scraftinite",
+        "megaEvolves": "Scrafty"
+    },
+    "skarmorite": {
+        "kind": "Item",
+        "id": "skarmorite",
+        "name": "Skarmorite",
+        "megaEvolves": "Skarmory"
+    },
+    "starminite": {
+        "kind": "Item",
+        "id": "starminite",
+        "name": "Starminite",
+        "megaEvolves": "Starmie"
+    },
+    "victreebelite": {
+        "kind": "Item",
+        "id": "victreebelite",
+        "name": "Victreebelite",
+        "megaEvolves": "Victreebel"
+    },
+    "zygardite": {
+        "kind": "Item",
+        "id": "zygardite",
+        "name": "Zygardite",
+        "megaEvolves": "Zygarde-Complete"
+    },
+    "absolitez": {
+        "kind": "Item",
+        "id": "absolitez",
+        "name": "Absolite Z"
+    },
+    "baxcalibrite": {
+        "kind": "Item",
+        "id": "baxcalibrite",
+        "name": "Baxcalibrite"
+    },
+    "chimechite": {
+        "kind": "Item",
+        "id": "chimechite",
+        "name": "Chimechite"
+    },
+    "crabominite": {
+        "kind": "Item",
+        "id": "crabominite",
+        "name": "Crabominite"
+    },
+    "darkranite": {
+        "kind": "Item",
+        "id": "darkranite",
+        "name": "Darkranite"
+    },
+    "garchompitez": {
+        "kind": "Item",
+        "id": "garchompitez",
+        "name": "Garchompite Z"
+    },
+    "glimmoranite": {
+        "kind": "Item",
+        "id": "glimmoranite",
+        "name": "Glimmoranite"
+    },
+    "golisopite": {
+        "kind": "Item",
+        "id": "golisopite",
+        "name": "Golisopite"
+    },
+    "golurkite": {
+        "kind": "Item",
+        "id": "golurkite",
+        "name": "Golurkite"
+    },
+    "heatranite": {
+        "kind": "Item",
+        "id": "heatranite",
+        "name": "Heatranite"
+    },
+    "lucarionitez": {
+        "kind": "Item",
+        "id": "lucarionitez",
+        "name": "Lucarionite Z"
+    },
+    "magearnite": {
+        "kind": "Item",
+        "id": "magearnite",
+        "name": "Magearnite"
+    },
+    "meowsticite": {
+        "kind": "Item",
+        "id": "meowsticite",
+        "name": "Meowsticite"
+    },
+    "raichunitex": {
+        "kind": "Item",
+        "id": "raichunitex",
+        "name": "Raichunite X"
+    },
+    "raichunitey": {
+        "kind": "Item",
+        "id": "raichunitey",
+        "name": "Raichunite Y"
+    },
+    "scovillainite": {
+        "kind": "Item",
+        "id": "scovillainite",
+        "name": "Scovillainite"
+    },
+    "staraptite": {
+        "kind": "Item",
+        "id": "staraptite",
+        "name": "Staraptite"
+    },
+    "tatsugirinite": {
+        "kind": "Item",
+        "id": "tatsugirinite",
+        "name": "Tatsugirinite"
+    },
+    "zeraorite": {
+        "kind": "Item",
+        "id": "zeraorite",
+        "name": "Zeraorite"
+    },
+    "adamantcrystal": {
+        "kind": "Item",
+        "id": "adamantcrystal",
+        "name": "Adamant Crystal"
+    },
+    "auspiciousarmor": {
+        "kind": "Item",
+        "id": "auspiciousarmor",
+        "name": "Auspicious Armor"
+    },
+    "abilityshield": {
+        "kind": "Item",
+        "id": "abilityshield",
+        "name": "Ability Shield"
+    },
+    "boosterenergy": {
+        "kind": "Item",
+        "id": "boosterenergy",
+        "name": "Booster Energy"
+    },
+    "clearamulet": {
+        "kind": "Item",
+        "id": "clearamulet",
+        "name": "Clear Amulet"
+    },
+    "cornerstonemask": {
+        "kind": "Item",
+        "id": "cornerstonemask",
+        "name": "Cornerstone Mask"
+    },
+    "covertcloak": {
+        "kind": "Item",
+        "id": "covertcloak",
+        "name": "Covert Cloak"
+    },
+    "fairyfeather": {
+        "kind": "Item",
+        "id": "fairyfeather",
+        "name": "Fairy Feather"
+    },
+    "hearthflamemask": {
+        "kind": "Item",
+        "id": "hearthflamemask",
+        "name": "Hearthflame Mask"
+    },
+    "loadeddice": {
+        "kind": "Item",
+        "id": "loadeddice",
+        "name": "Loaded Dice"
+    },
+    "maliciousarmor": {
+        "kind": "Item",
+        "id": "maliciousarmor",
+        "name": "Malicious Armor"
+    },
+    "metalalloy": {
+        "kind": "Item",
+        "id": "metalalloy",
+        "name": "Metal Alloy"
+    },
+    "mirrorherb": {
+        "kind": "Item",
+        "id": "mirrorherb",
+        "name": "Mirror Herb"
+    },
+    "punchingglove": {
+        "kind": "Item",
+        "id": "punchingglove",
+        "name": "Punching Glove"
+    },
+    "lustrousglobe": {
+        "kind": "Item",
+        "id": "lustrousglobe",
+        "name": "Lustrous Globe"
+    },
+    "griseouscore": {
+        "kind": "Item",
+        "id": "griseouscore",
+        "name": "Griseous Core"
+    },
+    "strangeball": {
+        "kind": "Item",
+        "id": "strangeball",
+        "name": "Strange Ball"
+    },
+    "wellspringmask": {
+        "kind": "Item",
+        "id": "wellspringmask",
+        "name": "Wellspring Mask"
+    }
+}

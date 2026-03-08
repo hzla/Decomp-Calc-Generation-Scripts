@@ -2,7 +2,7 @@ require 'json'
 require_relative 'helpers'
 
 
-move_file = File.readlines("../src/data/moves_info.h")
+move_file = File.readlines("../src/data/battle_moves.h")
 
 
 
@@ -14,8 +14,9 @@ moves = {}
 
 move_file.each_with_index do |line, i| 
 	
-	if line.include?(".name = COMPOUND_STRING")
-		current_move = line.split('"')[1]
+	if line.include?("[MOVE_")
+		current_move =   normalize(line.split('[MOVE_')[1])
+		p current_move
 		moves[current_move] ||= {}
 		moves[current_move]["flags"] ||= {}
 		is_drain = false
@@ -24,6 +25,10 @@ move_file.each_with_index do |line, i|
 
 	if line.include?(".power")
 		moves[current_move]["bp"] = line[/\d+/].to_i
+	end
+
+	if line.include?(".effect")
+		moves[current_move]["eff"] = line[/EFFECT_([A-Z]+)/, 1]
 	end
 
 	if line.include?(".type")
@@ -42,6 +47,11 @@ move_file.each_with_index do |line, i|
 		moves[current_move]["acc"] = line[/\d+/].to_i
 	end
 
+	if line.include?(".priority")
+		moves[current_move]["priority"] = line[/\d+/].to_i if line[/\d+/].to_i != 0
+	end
+
+
 	if line.include?(".target")
 		if line.include?("BOTH")
 			moves[current_move]["target"] = "allAdjacentFoes"
@@ -50,6 +60,10 @@ move_file.each_with_index do |line, i|
 		if line.include?("FOES_AND_ALLY") 
 			moves[current_move]["target"] = "allAdjacent"
 		end
+	end
+
+	if line.include?(".criticalHitStage")
+		moves[current_move]["crit_stage"] = line[/\d+/].to_i
 	end
 
 	if line.include?(".strikeCount")
@@ -79,6 +93,28 @@ move_file.each_with_index do |line, i|
 
 	if line.include?(".alwaysCritical")
 		moves[current_move][".willCrit"] = true
+	end
+
+	# Additional Effect
+
+	if line.include?("ADDITIONAL_EFFECTS")
+		effect_line = search_next_n_lines_for(move_file, "MOVE_EFFECT_", i, 2)
+		move_effect = effect_line.split("MOVE_EFFECT_")[1][0..-3]
+		moves[current_move]["addEff"] = move_effect
+
+		target_line = search_next_n_lines_for(move_file, ".self", i, 2)
+		if target_line.include?(".self")
+			moves[current_move]["self"] = 1
+		end
+		
+		chance_line = search_next_n_lines_for(move_file, ".chance", i, 7)
+		if chance_line.include?(".chance")
+			eff_chance = chance_line.split(" = ")[1][0..-3].to_i
+		else
+			eff_chance = 100
+		end
+		moves[current_move]["effChance"] = eff_chance
+
 	end
 
 	# FLAGS
@@ -144,6 +180,8 @@ move_file.each_with_index do |line, i|
 	end
 end
 
+# additional effects special cases
+# lower own stats
 
 
 File.write("output/moves.json", JSON.pretty_generate(moves))

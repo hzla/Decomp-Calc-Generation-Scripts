@@ -1,0 +1,1567 @@
+{
+    "airlock": {
+        "kind": "Ability",
+        "id": "airlock",
+        "name": "Air Lock"
+    },
+    "arenatrap": {
+        "kind": "Ability",
+        "id": "arenatrap",
+        "name": "Arena Trap"
+    },
+    "battlearmor": {
+        "kind": "Ability",
+        "id": "battlearmor",
+        "name": "Battle Armor"
+    },
+    "blaze": {
+        "kind": "Ability",
+        "id": "blaze",
+        "name": "Blaze"
+    },
+    "chlorophyll": {
+        "kind": "Ability",
+        "id": "chlorophyll",
+        "name": "Chlorophyll"
+    },
+    "clearbody": {
+        "kind": "Ability",
+        "id": "clearbody",
+        "name": "Clear Body"
+    },
+    "cloudnine": {
+        "kind": "Ability",
+        "id": "cloudnine",
+        "name": "Cloud Nine"
+    },
+    "colorchange": {
+        "kind": "Ability",
+        "id": "colorchange",
+        "name": "Color Change"
+    },
+    "compoundeyes": {
+        "kind": "Ability",
+        "id": "compoundeyes",
+        "name": "Compound Eyes"
+    },
+    "cutecharm": {
+        "kind": "Ability",
+        "id": "cutecharm",
+        "name": "Cute Charm"
+    },
+    "drizzle": {
+        "kind": "Ability",
+        "id": "drizzle",
+        "name": "Drizzle"
+    },
+    "damp": {
+        "kind": "Ability",
+        "id": "damp",
+        "name": "Damp"
+    },
+    "drought": {
+        "kind": "Ability",
+        "id": "drought",
+        "name": "Drought"
+    },
+    "earlybird": {
+        "kind": "Ability",
+        "id": "earlybird",
+        "name": "Early Bird"
+    },
+    "effectspore": {
+        "kind": "Ability",
+        "id": "effectspore",
+        "name": "Effect Spore"
+    },
+    "flamebody": {
+        "kind": "Ability",
+        "id": "flamebody",
+        "name": "Flame Body"
+    },
+    "flashfire": {
+        "kind": "Ability",
+        "id": "flashfire",
+        "name": "Flash Fire"
+    },
+    "forecast": {
+        "kind": "Ability",
+        "id": "forecast",
+        "name": "Forecast"
+    },
+    "guts": {
+        "kind": "Ability",
+        "id": "guts",
+        "name": "Guts"
+    },
+    "hugepower": {
+        "kind": "Ability",
+        "id": "hugepower",
+        "name": "Huge Power"
+    },
+    "hustle": {
+        "kind": "Ability",
+        "id": "hustle",
+        "name": "Hustle"
+    },
+    "hypercutter": {
+        "kind": "Ability",
+        "id": "hypercutter",
+        "name": "Hyper Cutter"
+    },
+    "illuminate": {
+        "kind": "Ability",
+        "id": "illuminate",
+        "name": "Illuminate"
+    },
+    "immunity": {
+        "kind": "Ability",
+        "id": "immunity",
+        "name": "Immunity"
+    },
+    "innerfocus": {
+        "kind": "Ability",
+        "id": "innerfocus",
+        "name": "Inner Focus"
+    },
+    "insomnia": {
+        "kind": "Ability",
+        "id": "insomnia",
+        "name": "Insomnia"
+    },
+    "intimidate": {
+        "kind": "Ability",
+        "id": "intimidate",
+        "name": "Intimidate"
+    },
+    "keeneye": {
+        "kind": "Ability",
+        "id": "keeneye",
+        "name": "Keen Eye"
+    },
+    "levitate": {
+        "kind": "Ability",
+        "id": "levitate",
+        "name": "Levitate"
+    },
+    "lightningrod": {
+        "kind": "Ability",
+        "id": "lightningrod",
+        "name": "Lightning Rod"
+    },
+    "limber": {
+        "kind": "Ability",
+        "id": "limber",
+        "name": "Limber"
+    },
+    "liquidooze": {
+        "kind": "Ability",
+        "id": "liquidooze",
+        "name": "Liquid Ooze"
+    },
+    "magmaarmor": {
+        "kind": "Ability",
+        "id": "magmaarmor",
+        "name": "Magma Armor"
+    },
+    "magnetpull": {
+        "kind": "Ability",
+        "id": "magnetpull",
+        "name": "Magnet Pull"
+    },
+    "marvelscale": {
+        "kind": "Ability",
+        "id": "marvelscale",
+        "name": "Marvel Scale"
+    },
+    "minus": {
+        "kind": "Ability",
+        "id": "minus",
+        "name": "Minus"
+    },
+    "naturalcure": {
+        "kind": "Ability",
+        "id": "naturalcure",
+        "name": "Natural Cure"
+    },
+    "oblivious": {
+        "kind": "Ability",
+        "id": "oblivious",
+        "name": "Oblivious"
+    },
+    "overgrow": {
+        "kind": "Ability",
+        "id": "overgrow",
+        "name": "Overgrow"
+    },
+    "owntempo": {
+        "kind": "Ability",
+        "id": "owntempo",
+        "name": "Own Tempo"
+    },
+    "pickup": {
+        "kind": "Ability",
+        "id": "pickup",
+        "name": "Pickup"
+    },
+    "plus": {
+        "kind": "Ability",
+        "id": "plus",
+        "name": "Plus"
+    },
+    "poisonpoint": {
+        "kind": "Ability",
+        "id": "poisonpoint",
+        "name": "Poison Point"
+    },
+    "pressure": {
+        "kind": "Ability",
+        "id": "pressure",
+        "name": "Pressure"
+    },
+    "purepower": {
+        "kind": "Ability",
+        "id": "purepower",
+        "name": "Pure Power"
+    },
+    "raindish": {
+        "kind": "Ability",
+        "id": "raindish",
+        "name": "Rain Dish"
+    },
+    "rockhead": {
+        "kind": "Ability",
+        "id": "rockhead",
+        "name": "Rock Head"
+    },
+    "roughskin": {
+        "kind": "Ability",
+        "id": "roughskin",
+        "name": "Rough Skin"
+    },
+    "runaway": {
+        "kind": "Ability",
+        "id": "runaway",
+        "name": "Run Away"
+    },
+    "sandstream": {
+        "kind": "Ability",
+        "id": "sandstream",
+        "name": "Sand Stream"
+    },
+    "sandveil": {
+        "kind": "Ability",
+        "id": "sandveil",
+        "name": "Sand Veil"
+    },
+    "serenegrace": {
+        "kind": "Ability",
+        "id": "serenegrace",
+        "name": "Serene Grace"
+    },
+    "shadowtag": {
+        "kind": "Ability",
+        "id": "shadowtag",
+        "name": "Shadow Tag"
+    },
+    "shedskin": {
+        "kind": "Ability",
+        "id": "shedskin",
+        "name": "Shed Skin"
+    },
+    "shellarmor": {
+        "kind": "Ability",
+        "id": "shellarmor",
+        "name": "Shell Armor"
+    },
+    "shielddust": {
+        "kind": "Ability",
+        "id": "shielddust",
+        "name": "Shield Dust"
+    },
+    "soundproof": {
+        "kind": "Ability",
+        "id": "soundproof",
+        "name": "Soundproof"
+    },
+    "speedboost": {
+        "kind": "Ability",
+        "id": "speedboost",
+        "name": "Speed Boost"
+    },
+    "static": {
+        "kind": "Ability",
+        "id": "static",
+        "name": "Static"
+    },
+    "stench": {
+        "kind": "Ability",
+        "id": "stench",
+        "name": "Stench"
+    },
+    "stickyhold": {
+        "kind": "Ability",
+        "id": "stickyhold",
+        "name": "Sticky Hold"
+    },
+    "sturdy": {
+        "kind": "Ability",
+        "id": "sturdy",
+        "name": "Sturdy"
+    },
+    "suctioncups": {
+        "kind": "Ability",
+        "id": "suctioncups",
+        "name": "Suction Cups"
+    },
+    "swarm": {
+        "kind": "Ability",
+        "id": "swarm",
+        "name": "Swarm"
+    },
+    "swiftswim": {
+        "kind": "Ability",
+        "id": "swiftswim",
+        "name": "Swift Swim"
+    },
+    "synchronize": {
+        "kind": "Ability",
+        "id": "synchronize",
+        "name": "Synchronize"
+    },
+    "thickfat": {
+        "kind": "Ability",
+        "id": "thickfat",
+        "name": "Thick Fat"
+    },
+    "torrent": {
+        "kind": "Ability",
+        "id": "torrent",
+        "name": "Torrent"
+    },
+    "trace": {
+        "kind": "Ability",
+        "id": "trace",
+        "name": "Trace"
+    },
+    "truant": {
+        "kind": "Ability",
+        "id": "truant",
+        "name": "Truant"
+    },
+    "vitalspirit": {
+        "kind": "Ability",
+        "id": "vitalspirit",
+        "name": "Vital Spirit"
+    },
+    "voltabsorb": {
+        "kind": "Ability",
+        "id": "voltabsorb",
+        "name": "Volt Absorb"
+    },
+    "waterabsorb": {
+        "kind": "Ability",
+        "id": "waterabsorb",
+        "name": "Water Absorb"
+    },
+    "waterveil": {
+        "kind": "Ability",
+        "id": "waterveil",
+        "name": "Water Veil"
+    },
+    "whitesmoke": {
+        "kind": "Ability",
+        "id": "whitesmoke",
+        "name": "White Smoke"
+    },
+    "wonderguard": {
+        "kind": "Ability",
+        "id": "wonderguard",
+        "name": "Wonder Guard"
+    },
+    "adaptability": {
+        "kind": "Ability",
+        "id": "adaptability",
+        "name": "Adaptability"
+    },
+    "aftermath": {
+        "kind": "Ability",
+        "id": "aftermath",
+        "name": "Aftermath"
+    },
+    "angerpoint": {
+        "kind": "Ability",
+        "id": "angerpoint",
+        "name": "Anger Point"
+    },
+    "anticipation": {
+        "kind": "Ability",
+        "id": "anticipation",
+        "name": "Anticipation"
+    },
+    "baddreams": {
+        "kind": "Ability",
+        "id": "baddreams",
+        "name": "Bad Dreams"
+    },
+    "download": {
+        "kind": "Ability",
+        "id": "download",
+        "name": "Download"
+    },
+    "dryskin": {
+        "kind": "Ability",
+        "id": "dryskin",
+        "name": "Dry Skin"
+    },
+    "filter": {
+        "kind": "Ability",
+        "id": "filter",
+        "name": "Filter"
+    },
+    "flowergift": {
+        "kind": "Ability",
+        "id": "flowergift",
+        "name": "Flower Gift"
+    },
+    "forewarn": {
+        "kind": "Ability",
+        "id": "forewarn",
+        "name": "Forewarn"
+    },
+    "frisk": {
+        "kind": "Ability",
+        "id": "frisk",
+        "name": "Frisk"
+    },
+    "gluttony": {
+        "kind": "Ability",
+        "id": "gluttony",
+        "name": "Gluttony"
+    },
+    "heatproof": {
+        "kind": "Ability",
+        "id": "heatproof",
+        "name": "Heatproof"
+    },
+    "honeygather": {
+        "kind": "Ability",
+        "id": "honeygather",
+        "name": "Honey Gather"
+    },
+    "hydration": {
+        "kind": "Ability",
+        "id": "hydration",
+        "name": "Hydration"
+    },
+    "icebody": {
+        "kind": "Ability",
+        "id": "icebody",
+        "name": "Ice Body"
+    },
+    "ironfist": {
+        "kind": "Ability",
+        "id": "ironfist",
+        "name": "Iron Fist"
+    },
+    "klutz": {
+        "kind": "Ability",
+        "id": "klutz",
+        "name": "Klutz"
+    },
+    "leafguard": {
+        "kind": "Ability",
+        "id": "leafguard",
+        "name": "Leaf Guard"
+    },
+    "magicguard": {
+        "kind": "Ability",
+        "id": "magicguard",
+        "name": "Magic Guard"
+    },
+    "moldbreaker": {
+        "kind": "Ability",
+        "id": "moldbreaker",
+        "name": "Mold Breaker"
+    },
+    "motordrive": {
+        "kind": "Ability",
+        "id": "motordrive",
+        "name": "Motor Drive"
+    },
+    "mountaineer": {
+        "kind": "Ability",
+        "id": "mountaineer",
+        "name": "Mountaineer"
+    },
+    "multitype": {
+        "kind": "Ability",
+        "id": "multitype",
+        "name": "Multitype"
+    },
+    "noguard": {
+        "kind": "Ability",
+        "id": "noguard",
+        "name": "No Guard"
+    },
+    "normalize": {
+        "kind": "Ability",
+        "id": "normalize",
+        "name": "Normalize"
+    },
+    "persistent": {
+        "kind": "Ability",
+        "id": "persistent",
+        "name": "Persistent"
+    },
+    "poisonheal": {
+        "kind": "Ability",
+        "id": "poisonheal",
+        "name": "Poison Heal"
+    },
+    "quickfeet": {
+        "kind": "Ability",
+        "id": "quickfeet",
+        "name": "Quick Feet"
+    },
+    "rebound": {
+        "kind": "Ability",
+        "id": "rebound",
+        "name": "Rebound"
+    },
+    "reckless": {
+        "kind": "Ability",
+        "id": "reckless",
+        "name": "Reckless"
+    },
+    "rivalry": {
+        "kind": "Ability",
+        "id": "rivalry",
+        "name": "Rivalry"
+    },
+    "scrappy": {
+        "kind": "Ability",
+        "id": "scrappy",
+        "name": "Scrappy"
+    },
+    "simple": {
+        "kind": "Ability",
+        "id": "simple",
+        "name": "Simple"
+    },
+    "skilllink": {
+        "kind": "Ability",
+        "id": "skilllink",
+        "name": "Skill Link"
+    },
+    "slowstart": {
+        "kind": "Ability",
+        "id": "slowstart",
+        "name": "Slow Start"
+    },
+    "sniper": {
+        "kind": "Ability",
+        "id": "sniper",
+        "name": "Sniper"
+    },
+    "snowcloak": {
+        "kind": "Ability",
+        "id": "snowcloak",
+        "name": "Snow Cloak"
+    },
+    "snowwarning": {
+        "kind": "Ability",
+        "id": "snowwarning",
+        "name": "Snow Warning"
+    },
+    "solarpower": {
+        "kind": "Ability",
+        "id": "solarpower",
+        "name": "Solar Power"
+    },
+    "solidrock": {
+        "kind": "Ability",
+        "id": "solidrock",
+        "name": "Solid Rock"
+    },
+    "stall": {
+        "kind": "Ability",
+        "id": "stall",
+        "name": "Stall"
+    },
+    "steadfast": {
+        "kind": "Ability",
+        "id": "steadfast",
+        "name": "Steadfast"
+    },
+    "stormdrain": {
+        "kind": "Ability",
+        "id": "stormdrain",
+        "name": "Storm Drain"
+    },
+    "superluck": {
+        "kind": "Ability",
+        "id": "superluck",
+        "name": "Super Luck"
+    },
+    "tangledfeet": {
+        "kind": "Ability",
+        "id": "tangledfeet",
+        "name": "Tangled Feet"
+    },
+    "technician": {
+        "kind": "Ability",
+        "id": "technician",
+        "name": "Technician"
+    },
+    "tintedlens": {
+        "kind": "Ability",
+        "id": "tintedlens",
+        "name": "Tinted Lens"
+    },
+    "unaware": {
+        "kind": "Ability",
+        "id": "unaware",
+        "name": "Unaware"
+    },
+    "unburden": {
+        "kind": "Ability",
+        "id": "unburden",
+        "name": "Unburden"
+    },
+    "analytic": {
+        "kind": "Ability",
+        "id": "analytic",
+        "name": "Analytic"
+    },
+    "bigpecks": {
+        "kind": "Ability",
+        "id": "bigpecks",
+        "name": "Big Pecks"
+    },
+    "contrary": {
+        "kind": "Ability",
+        "id": "contrary",
+        "name": "Contrary"
+    },
+    "cursedbody": {
+        "kind": "Ability",
+        "id": "cursedbody",
+        "name": "Cursed Body"
+    },
+    "defeatist": {
+        "kind": "Ability",
+        "id": "defeatist",
+        "name": "Defeatist"
+    },
+    "defiant": {
+        "kind": "Ability",
+        "id": "defiant",
+        "name": "Defiant"
+    },
+    "flareboost": {
+        "kind": "Ability",
+        "id": "flareboost",
+        "name": "Flare Boost"
+    },
+    "friendguard": {
+        "kind": "Ability",
+        "id": "friendguard",
+        "name": "Friend Guard"
+    },
+    "harvest": {
+        "kind": "Ability",
+        "id": "harvest",
+        "name": "Harvest"
+    },
+    "healer": {
+        "kind": "Ability",
+        "id": "healer",
+        "name": "Healer"
+    },
+    "heavymetal": {
+        "kind": "Ability",
+        "id": "heavymetal",
+        "name": "Heavy Metal"
+    },
+    "illusion": {
+        "kind": "Ability",
+        "id": "illusion",
+        "name": "Illusion"
+    },
+    "imposter": {
+        "kind": "Ability",
+        "id": "imposter",
+        "name": "Imposter"
+    },
+    "infiltrator": {
+        "kind": "Ability",
+        "id": "infiltrator",
+        "name": "Infiltrator"
+    },
+    "ironbarbs": {
+        "kind": "Ability",
+        "id": "ironbarbs",
+        "name": "Iron Barbs"
+    },
+    "lightmetal": {
+        "kind": "Ability",
+        "id": "lightmetal",
+        "name": "Light Metal"
+    },
+    "justified": {
+        "kind": "Ability",
+        "id": "justified",
+        "name": "Justified"
+    },
+    "magicbounce": {
+        "kind": "Ability",
+        "id": "magicbounce",
+        "name": "Magic Bounce"
+    },
+    "moody": {
+        "kind": "Ability",
+        "id": "moody",
+        "name": "Moody"
+    },
+    "moxie": {
+        "kind": "Ability",
+        "id": "moxie",
+        "name": "Moxie"
+    },
+    "multiscale": {
+        "kind": "Ability",
+        "id": "multiscale",
+        "name": "Multiscale"
+    },
+    "mummy": {
+        "kind": "Ability",
+        "id": "mummy",
+        "name": "Mummy"
+    },
+    "overcoat": {
+        "kind": "Ability",
+        "id": "overcoat",
+        "name": "Overcoat"
+    },
+    "pickpocket": {
+        "kind": "Ability",
+        "id": "pickpocket",
+        "name": "Pickpocket"
+    },
+    "poisontouch": {
+        "kind": "Ability",
+        "id": "poisontouch",
+        "name": "Poison Touch"
+    },
+    "prankster": {
+        "kind": "Ability",
+        "id": "prankster",
+        "name": "Prankster"
+    },
+    "rattled": {
+        "kind": "Ability",
+        "id": "rattled",
+        "name": "Rattled"
+    },
+    "regenerator": {
+        "kind": "Ability",
+        "id": "regenerator",
+        "name": "Regenerator"
+    },
+    "sandforce": {
+        "kind": "Ability",
+        "id": "sandforce",
+        "name": "Sand Force"
+    },
+    "sandrush": {
+        "kind": "Ability",
+        "id": "sandrush",
+        "name": "Sand Rush"
+    },
+    "sapsipper": {
+        "kind": "Ability",
+        "id": "sapsipper",
+        "name": "Sap Sipper"
+    },
+    "sheerforce": {
+        "kind": "Ability",
+        "id": "sheerforce",
+        "name": "Sheer Force"
+    },
+    "telepathy": {
+        "kind": "Ability",
+        "id": "telepathy",
+        "name": "Telepathy"
+    },
+    "teravolt": {
+        "kind": "Ability",
+        "id": "teravolt",
+        "name": "Teravolt"
+    },
+    "toxicboost": {
+        "kind": "Ability",
+        "id": "toxicboost",
+        "name": "Toxic Boost"
+    },
+    "turboblaze": {
+        "kind": "Ability",
+        "id": "turboblaze",
+        "name": "Turboblaze"
+    },
+    "unnerve": {
+        "kind": "Ability",
+        "id": "unnerve",
+        "name": "Unnerve"
+    },
+    "victorystar": {
+        "kind": "Ability",
+        "id": "victorystar",
+        "name": "Victory Star"
+    },
+    "weakarmor": {
+        "kind": "Ability",
+        "id": "weakarmor",
+        "name": "Weak Armor"
+    },
+    "wonderskin": {
+        "kind": "Ability",
+        "id": "wonderskin",
+        "name": "Wonder Skin"
+    },
+    "zenmode": {
+        "kind": "Ability",
+        "id": "zenmode",
+        "name": "Zen Mode"
+    },
+    "aerilate": {
+        "kind": "Ability",
+        "id": "aerilate",
+        "name": "Aerilate"
+    },
+    "aurabreak": {
+        "kind": "Ability",
+        "id": "aurabreak",
+        "name": "Aura Break"
+    },
+    "aromaveil": {
+        "kind": "Ability",
+        "id": "aromaveil",
+        "name": "Aroma Veil"
+    },
+    "bulletproof": {
+        "kind": "Ability",
+        "id": "bulletproof",
+        "name": "Bulletproof"
+    },
+    "cheekpouch": {
+        "kind": "Ability",
+        "id": "cheekpouch",
+        "name": "Cheek Pouch"
+    },
+    "competitive": {
+        "kind": "Ability",
+        "id": "competitive",
+        "name": "Competitive"
+    },
+    "darkaura": {
+        "kind": "Ability",
+        "id": "darkaura",
+        "name": "Dark Aura"
+    },
+    "deltastream": {
+        "kind": "Ability",
+        "id": "deltastream",
+        "name": "Delta Stream"
+    },
+    "desolateland": {
+        "kind": "Ability",
+        "id": "desolateland",
+        "name": "Desolate Land"
+    },
+    "fairyaura": {
+        "kind": "Ability",
+        "id": "fairyaura",
+        "name": "Fairy Aura"
+    },
+    "flowerveil": {
+        "kind": "Ability",
+        "id": "flowerveil",
+        "name": "Flower Veil"
+    },
+    "furcoat": {
+        "kind": "Ability",
+        "id": "furcoat",
+        "name": "Fur Coat"
+    },
+    "galewings": {
+        "kind": "Ability",
+        "id": "galewings",
+        "name": "Gale Wings"
+    },
+    "gooey": {
+        "kind": "Ability",
+        "id": "gooey",
+        "name": "Gooey"
+    },
+    "grasspelt": {
+        "kind": "Ability",
+        "id": "grasspelt",
+        "name": "Grass Pelt"
+    },
+    "magician": {
+        "kind": "Ability",
+        "id": "magician",
+        "name": "Magician"
+    },
+    "megalauncher": {
+        "kind": "Ability",
+        "id": "megalauncher",
+        "name": "Mega Launcher"
+    },
+    "parentalbond": {
+        "kind": "Ability",
+        "id": "parentalbond",
+        "name": "Parental Bond"
+    },
+    "pixilate": {
+        "kind": "Ability",
+        "id": "pixilate",
+        "name": "Pixilate"
+    },
+    "primordialsea": {
+        "kind": "Ability",
+        "id": "primordialsea",
+        "name": "Primordial Sea"
+    },
+    "protean": {
+        "kind": "Ability",
+        "id": "protean",
+        "name": "Protean"
+    },
+    "refrigerate": {
+        "kind": "Ability",
+        "id": "refrigerate",
+        "name": "Refrigerate"
+    },
+    "stancechange": {
+        "kind": "Ability",
+        "id": "stancechange",
+        "name": "Stance Change"
+    },
+    "strongjaw": {
+        "kind": "Ability",
+        "id": "strongjaw",
+        "name": "Strong Jaw"
+    },
+    "sweetveil": {
+        "kind": "Ability",
+        "id": "sweetveil",
+        "name": "Sweet Veil"
+    },
+    "symbiosis": {
+        "kind": "Ability",
+        "id": "symbiosis",
+        "name": "Symbiosis"
+    },
+    "toughclaws": {
+        "kind": "Ability",
+        "id": "toughclaws",
+        "name": "Tough Claws"
+    },
+    "battery": {
+        "kind": "Ability",
+        "id": "battery",
+        "name": "Battery"
+    },
+    "battlebond": {
+        "kind": "Ability",
+        "id": "battlebond",
+        "name": "Battle Bond"
+    },
+    "beastboost": {
+        "kind": "Ability",
+        "id": "beastboost",
+        "name": "Beast Boost"
+    },
+    "berserk": {
+        "kind": "Ability",
+        "id": "berserk",
+        "name": "Berserk"
+    },
+    "comatose": {
+        "kind": "Ability",
+        "id": "comatose",
+        "name": "Comatose"
+    },
+    "corrosion": {
+        "kind": "Ability",
+        "id": "corrosion",
+        "name": "Corrosion"
+    },
+    "dancer": {
+        "kind": "Ability",
+        "id": "dancer",
+        "name": "Dancer"
+    },
+    "dazzling": {
+        "kind": "Ability",
+        "id": "dazzling",
+        "name": "Dazzling"
+    },
+    "disguise": {
+        "kind": "Ability",
+        "id": "disguise",
+        "name": "Disguise"
+    },
+    "electricsurge": {
+        "kind": "Ability",
+        "id": "electricsurge",
+        "name": "Electric Surge"
+    },
+    "emergencyexit": {
+        "kind": "Ability",
+        "id": "emergencyexit",
+        "name": "Emergency Exit"
+    },
+    "fluffy": {
+        "kind": "Ability",
+        "id": "fluffy",
+        "name": "Fluffy"
+    },
+    "fullmetalbody": {
+        "kind": "Ability",
+        "id": "fullmetalbody",
+        "name": "Full Metal Body"
+    },
+    "galvanize": {
+        "kind": "Ability",
+        "id": "galvanize",
+        "name": "Galvanize"
+    },
+    "grassysurge": {
+        "kind": "Ability",
+        "id": "grassysurge",
+        "name": "Grassy Surge"
+    },
+    "innardsout": {
+        "kind": "Ability",
+        "id": "innardsout",
+        "name": "Innards Out"
+    },
+    "liquidvoice": {
+        "kind": "Ability",
+        "id": "liquidvoice",
+        "name": "Liquid Voice"
+    },
+    "longreach": {
+        "kind": "Ability",
+        "id": "longreach",
+        "name": "Long Reach"
+    },
+    "merciless": {
+        "kind": "Ability",
+        "id": "merciless",
+        "name": "Merciless"
+    },
+    "mistysurge": {
+        "kind": "Ability",
+        "id": "mistysurge",
+        "name": "Misty Surge"
+    },
+    "neuroforce": {
+        "kind": "Ability",
+        "id": "neuroforce",
+        "name": "Neuroforce"
+    },
+    "powerconstruct": {
+        "kind": "Ability",
+        "id": "powerconstruct",
+        "name": "Power Construct"
+    },
+    "powerofalchemy": {
+        "kind": "Ability",
+        "id": "powerofalchemy",
+        "name": "Power of Alchemy"
+    },
+    "prismarmor": {
+        "kind": "Ability",
+        "id": "prismarmor",
+        "name": "Prism Armor"
+    },
+    "psychicsurge": {
+        "kind": "Ability",
+        "id": "psychicsurge",
+        "name": "Psychic Surge"
+    },
+    "queenlymajesty": {
+        "kind": "Ability",
+        "id": "queenlymajesty",
+        "name": "Queenly Majesty"
+    },
+    "rkssystem": {
+        "kind": "Ability",
+        "id": "rkssystem",
+        "name": "RKS System"
+    },
+    "receiver": {
+        "kind": "Ability",
+        "id": "receiver",
+        "name": "Receiver"
+    },
+    "schooling": {
+        "kind": "Ability",
+        "id": "schooling",
+        "name": "Schooling"
+    },
+    "shadowshield": {
+        "kind": "Ability",
+        "id": "shadowshield",
+        "name": "Shadow Shield"
+    },
+    "shieldsdown": {
+        "kind": "Ability",
+        "id": "shieldsdown",
+        "name": "Shields Down"
+    },
+    "slushrush": {
+        "kind": "Ability",
+        "id": "slushrush",
+        "name": "Slush Rush"
+    },
+    "stamina": {
+        "kind": "Ability",
+        "id": "stamina",
+        "name": "Stamina"
+    },
+    "stakeout": {
+        "kind": "Ability",
+        "id": "stakeout",
+        "name": "Stakeout"
+    },
+    "steelworker": {
+        "kind": "Ability",
+        "id": "steelworker",
+        "name": "Steelworker"
+    },
+    "soulheart": {
+        "kind": "Ability",
+        "id": "soulheart",
+        "name": "Soul-Heart"
+    },
+    "surgesurfer": {
+        "kind": "Ability",
+        "id": "surgesurfer",
+        "name": "Surge Surfer"
+    },
+    "tanglinghair": {
+        "kind": "Ability",
+        "id": "tanglinghair",
+        "name": "Tangling Hair"
+    },
+    "triage": {
+        "kind": "Ability",
+        "id": "triage",
+        "name": "Triage"
+    },
+    "waterbubble": {
+        "kind": "Ability",
+        "id": "waterbubble",
+        "name": "Water Bubble"
+    },
+    "watercompaction": {
+        "kind": "Ability",
+        "id": "watercompaction",
+        "name": "Water Compaction"
+    },
+    "wimpout": {
+        "kind": "Ability",
+        "id": "wimpout",
+        "name": "Wimp Out"
+    },
+    "asoneglastrier": {
+        "kind": "Ability",
+        "id": "asoneglastrier",
+        "name": "As One (Glastrier)"
+    },
+    "asonespectrier": {
+        "kind": "Ability",
+        "id": "asonespectrier",
+        "name": "As One (Spectrier)"
+    },
+    "ballfetch": {
+        "kind": "Ability",
+        "id": "ballfetch",
+        "name": "Ball Fetch"
+    },
+    "chillingneigh": {
+        "kind": "Ability",
+        "id": "chillingneigh",
+        "name": "Chilling Neigh"
+    },
+    "cottondown": {
+        "kind": "Ability",
+        "id": "cottondown",
+        "name": "Cotton Down"
+    },
+    "curiousmedicine": {
+        "kind": "Ability",
+        "id": "curiousmedicine",
+        "name": "Curious Medicine"
+    },
+    "dauntlessshield": {
+        "kind": "Ability",
+        "id": "dauntlessshield",
+        "name": "Dauntless Shield"
+    },
+    "dragonsmaw": {
+        "kind": "Ability",
+        "id": "dragonsmaw",
+        "name": "Dragon's Maw"
+    },
+    "gorillatactics": {
+        "kind": "Ability",
+        "id": "gorillatactics",
+        "name": "Gorilla Tactics"
+    },
+    "grimneigh": {
+        "kind": "Ability",
+        "id": "grimneigh",
+        "name": "Grim Neigh"
+    },
+    "gulpmissile": {
+        "kind": "Ability",
+        "id": "gulpmissile",
+        "name": "Gulp Missile"
+    },
+    "hungerswitch": {
+        "kind": "Ability",
+        "id": "hungerswitch",
+        "name": "Hunger Switch"
+    },
+    "iceface": {
+        "kind": "Ability",
+        "id": "iceface",
+        "name": "Ice Face"
+    },
+    "icescales": {
+        "kind": "Ability",
+        "id": "icescales",
+        "name": "Ice Scales"
+    },
+    "intrepidsword": {
+        "kind": "Ability",
+        "id": "intrepidsword",
+        "name": "Intrepid Sword"
+    },
+    "libero": {
+        "kind": "Ability",
+        "id": "libero",
+        "name": "Libero"
+    },
+    "mimicry": {
+        "kind": "Ability",
+        "id": "mimicry",
+        "name": "Mimicry"
+    },
+    "mirrorarmor": {
+        "kind": "Ability",
+        "id": "mirrorarmor",
+        "name": "Mirror Armor"
+    },
+    "neutralizinggas": {
+        "kind": "Ability",
+        "id": "neutralizinggas",
+        "name": "Neutralizing Gas"
+    },
+    "pastelveil": {
+        "kind": "Ability",
+        "id": "pastelveil",
+        "name": "Pastel Veil"
+    },
+    "perishbody": {
+        "kind": "Ability",
+        "id": "perishbody",
+        "name": "Perish Body"
+    },
+    "powerspot": {
+        "kind": "Ability",
+        "id": "powerspot",
+        "name": "Power Spot"
+    },
+    "propellertail": {
+        "kind": "Ability",
+        "id": "propellertail",
+        "name": "Propeller Tail"
+    },
+    "punkrock": {
+        "kind": "Ability",
+        "id": "punkrock",
+        "name": "Punk Rock"
+    },
+    "quickdraw": {
+        "kind": "Ability",
+        "id": "quickdraw",
+        "name": "Quick Draw"
+    },
+    "ripen": {
+        "kind": "Ability",
+        "id": "ripen",
+        "name": "Ripen"
+    },
+    "sandspit": {
+        "kind": "Ability",
+        "id": "sandspit",
+        "name": "Sand Spit"
+    },
+    "screencleaner": {
+        "kind": "Ability",
+        "id": "screencleaner",
+        "name": "Screen Cleaner"
+    },
+    "stalwart": {
+        "kind": "Ability",
+        "id": "stalwart",
+        "name": "Stalwart"
+    },
+    "steamengine": {
+        "kind": "Ability",
+        "id": "steamengine",
+        "name": "Steam Engine"
+    },
+    "steelyspirit": {
+        "kind": "Ability",
+        "id": "steelyspirit",
+        "name": "Steely Spirit"
+    },
+    "transistor": {
+        "kind": "Ability",
+        "id": "transistor",
+        "name": "Transistor"
+    },
+    "unseenfist": {
+        "kind": "Ability",
+        "id": "unseenfist",
+        "name": "Unseen Fist"
+    },
+    "wanderingspirit": {
+        "kind": "Ability",
+        "id": "wanderingspirit",
+        "name": "Wandering Spirit"
+    },
+    "angershell": {
+        "kind": "Ability",
+        "id": "angershell",
+        "name": "Anger Shell"
+    },
+    "armortail": {
+        "kind": "Ability",
+        "id": "armortail",
+        "name": "Armor Tail"
+    },
+    "beadsofruin": {
+        "kind": "Ability",
+        "id": "beadsofruin",
+        "name": "Beads of Ruin"
+    },
+    "commander": {
+        "kind": "Ability",
+        "id": "commander",
+        "name": "Commander"
+    },
+    "costar": {
+        "kind": "Ability",
+        "id": "costar",
+        "name": "Costar"
+    },
+    "cudchew": {
+        "kind": "Ability",
+        "id": "cudchew",
+        "name": "Cud Chew"
+    },
+    "eartheater": {
+        "kind": "Ability",
+        "id": "eartheater",
+        "name": "Earth Eater"
+    },
+    "electromorphosis": {
+        "kind": "Ability",
+        "id": "electromorphosis",
+        "name": "Electromorphosis"
+    },
+    "embodyaspectcornerstone": {
+        "kind": "Ability",
+        "id": "embodyaspectcornerstone",
+        "name": "Embody Aspect (Cornerstone)"
+    },
+    "embodyaspectheartflame": {
+        "kind": "Ability",
+        "id": "embodyaspectheartflame",
+        "name": "Embody Aspect (Heartflame)"
+    },
+    "embodyaspectteal": {
+        "kind": "Ability",
+        "id": "embodyaspectteal",
+        "name": "Embody Aspect (Teal)"
+    },
+    "embodyaspectwellspring": {
+        "kind": "Ability",
+        "id": "embodyaspectwellspring",
+        "name": "Embody Aspect (Wellspring)"
+    },
+    "goodasgold": {
+        "kind": "Ability",
+        "id": "goodasgold",
+        "name": "Good as Gold"
+    },
+    "guarddog": {
+        "kind": "Ability",
+        "id": "guarddog",
+        "name": "Guard Dog"
+    },
+    "hadronengine": {
+        "kind": "Ability",
+        "id": "hadronengine",
+        "name": "Hadron Engine"
+    },
+    "hospitality": {
+        "kind": "Ability",
+        "id": "hospitality",
+        "name": "Hospitality"
+    },
+    "lingeringaroma": {
+        "kind": "Ability",
+        "id": "lingeringaroma",
+        "name": "Lingering Aroma"
+    },
+    "mindseye": {
+        "kind": "Ability",
+        "id": "mindseye",
+        "name": "Mind's Eye"
+    },
+    "myceliummight": {
+        "kind": "Ability",
+        "id": "myceliummight",
+        "name": "Mycelium Might"
+    },
+    "opportunist": {
+        "kind": "Ability",
+        "id": "opportunist",
+        "name": "Opportunist"
+    },
+    "orichalcumpulse": {
+        "kind": "Ability",
+        "id": "orichalcumpulse",
+        "name": "Orichalcum Pulse"
+    },
+    "poisonpuppeteer": {
+        "kind": "Ability",
+        "id": "poisonpuppeteer",
+        "name": "Poison Puppeteer"
+    },
+    "protosynthesis": {
+        "kind": "Ability",
+        "id": "protosynthesis",
+        "name": "Protosynthesis"
+    },
+    "purifyingsalt": {
+        "kind": "Ability",
+        "id": "purifyingsalt",
+        "name": "Purifying Salt"
+    },
+    "quarkdrive": {
+        "kind": "Ability",
+        "id": "quarkdrive",
+        "name": "Quark Drive"
+    },
+    "rockypayload": {
+        "kind": "Ability",
+        "id": "rockypayload",
+        "name": "Rocky Payload"
+    },
+    "seedsower": {
+        "kind": "Ability",
+        "id": "seedsower",
+        "name": "Seed Sower"
+    },
+    "sharpness": {
+        "kind": "Ability",
+        "id": "sharpness",
+        "name": "Sharpness"
+    },
+    "supersweetsyrup": {
+        "kind": "Ability",
+        "id": "supersweetsyrup",
+        "name": "Supersweet Syrup"
+    },
+    "supremeoverlord": {
+        "kind": "Ability",
+        "id": "supremeoverlord",
+        "name": "Supreme Overlord"
+    },
+    "swordofruin": {
+        "kind": "Ability",
+        "id": "swordofruin",
+        "name": "Sword of Ruin"
+    },
+    "tabletsofruin": {
+        "kind": "Ability",
+        "id": "tabletsofruin",
+        "name": "Tablets of Ruin"
+    },
+    "terashell": {
+        "kind": "Ability",
+        "id": "terashell",
+        "name": "Tera Shell"
+    },
+    "terashift": {
+        "kind": "Ability",
+        "id": "terashift",
+        "name": "Tera Shift"
+    },
+    "teraformzero": {
+        "kind": "Ability",
+        "id": "teraformzero",
+        "name": "Teraform Zero"
+    },
+    "thermalexchange": {
+        "kind": "Ability",
+        "id": "thermalexchange",
+        "name": "Thermal Exchange"
+    },
+    "toxicchain": {
+        "kind": "Ability",
+        "id": "toxicchain",
+        "name": "Toxic Chain"
+    },
+    "toxicdebris": {
+        "kind": "Ability",
+        "id": "toxicdebris",
+        "name": "Toxic Debris"
+    },
+    "vesselofruin": {
+        "kind": "Ability",
+        "id": "vesselofruin",
+        "name": "Vessel of Ruin"
+    },
+    "wellbakedbody": {
+        "kind": "Ability",
+        "id": "wellbakedbody",
+        "name": "Well-Baked Body"
+    },
+    "windpower": {
+        "kind": "Ability",
+        "id": "windpower",
+        "name": "Wind Power"
+    },
+    "windrider": {
+        "kind": "Ability",
+        "id": "windrider",
+        "name": "Wind Rider"
+    },
+    "zerotohero": {
+        "kind": "Ability",
+        "id": "zerotohero",
+        "name": "Zero to Hero"
+    }
+}

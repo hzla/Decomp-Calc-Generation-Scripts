@@ -6,6 +6,11 @@ def format_move_name(move_string)
     .join(' ')
 end
 
+
+def normalize(str)
+  str.gsub(/[^a-zA-Z0-9]/, '').downcase
+end
+
 def format_learnset_move_name(move_string)
 	move_string
     .split(' ')
@@ -24,6 +29,18 @@ def transform_items
 		"Zacian" => ["Rusted Shield", "Zacian-Crowned"],
 		"Rayquaza" => [nil, "Rayquaza-Mega"]
 	}
+end
+
+def search_next_n_lines_for lines, search_string, start, n
+	i = 0
+	until i > n
+		line = lines[start + i]
+		if line.include?(search_string)
+			return line
+		end
+		i += 1
+	end
+	return ""
 end
 
 
@@ -79,6 +96,7 @@ def species_sub species, snake_case=false
 	    "_DRIVE" => "",
 	    "_EAST_SEA" => "_East",
 	    "_WEST" => "",
+	    "_EAST" => "",
 	    "_FAMILY_OF_FOUR" => "_Four",
 	    "_FEMALE" => "_F",
 	    "_FLOWER" => "",
@@ -123,11 +141,7 @@ def species_sub species, snake_case=false
 	    "_UNREMARKABLE" => "",
 	    "TERAPAGOS_NORMAL" => "Terapagos",
 	    "_AMPED" => "",
-	    "DIALGA_PRIMAL" => "Dialga Primal",
-	    "PALKIA_PRIMAL" => "Palkia Primal"
 	}
-
-	
 
 	if snake_case
 
@@ -178,7 +192,6 @@ def showdown_subs move
 	    "Solarbeam": "Solar Beam",
 	    "Sonicboom": "Sonic Boom",
 	    "Poisonpowder": "Poison Powder",
-	    "Thunderpunch": "Thunder Punch",
 	    "Thundershock": "Thunder Shock",
 	    "Ancientpower": "Ancient Power",
 	    "Extremespeed": "Extreme Speed",
@@ -188,11 +201,9 @@ def showdown_subs move
 	    "Featherdance": "Feather Dance",
 	    "Faint Attack": "Feint Attack",
 	    "Smellingsalt": "Smelling Salts",
-	    "Roar Of Time": "Roar of Time",
 	    "U-Turn": "U-turn",
 	    "V-Create": "V-create",
 	    "Sand-Attack": "Sand Attack",
-	    "Selfdestruct": "Self-Destruct",
 	    "Softboiled": "Soft-Boiled",
 	    "Vicegrip": "Vise Grip",
 	    "Hi Jump Kick": "High Jump Kick",
@@ -202,7 +213,12 @@ def showdown_subs move
 	    "Freeze-dry": "Freeze-Dry",
 	    "Baby-doll Eyes": "Baby-Doll Eyes",
 	    "Mud-slap": "Mud-Slap",
-	    "X-scissor": "X-Scissor"
+	    "X-scissor": "X-Scissor",
+	    "Trick Or Treat": "Trick-or-Treat",
+	    "Natures Madness": "Nature's Madness",
+	    "Vice Grip": "Vise Grip",
+	    "Will-o-wisp": "Will-O-Wisp"
+
 	}
 	if subs[move.to_sym]
 		subs[move.to_sym]
